@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Season packs are declared here once they exist. Each pack is a directory of vector drawables whose
+  content hash is recorded by scripts/verify/check_assets.py; a pack that changes without a version
+  bump fails the build. The directories are created empty on purpose: no ornament is bundled until a
+  licensed one is acquired (see docs/ASSET_ACQUISITION_MANIFEST.md), and the designed fallback is the
+  theme gradient plus the motif key, which ships with the code.
+-->
+<resources>
+    <string name="season_packs_status">No ornament packs bundled yet; the designed fallback is active.</string>
+</resources>

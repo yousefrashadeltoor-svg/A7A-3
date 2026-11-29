@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="alarms_title">المنبهات</string>
+    <string name="alarms_add">منبه جديد</string>
+    <string name="alarms_new">منبه جديد</string>
+    <string name="alarms_next">التالي: %1$s</string>
+    <string name="alarms_none">لا يوجد منبه مجدول.</string>
+    <string name="alarms_permission_missing">المنبهات الدقيقة غير مسموح بها على هذا الجهاز. افتح الإعدادات ← المنبهات لمنحها.</string>
+    <string name="alarms_empty_title">لا توجد منبهات بعد</string>
+    <string name="alarms_empty_body">المنبه يستخدم ساعة النظام: يرن في وضع توفير الطاقة، وبعد إعادة التشغيل، وبعد تغيير المنطقة الزمنية.</string>
+    <string name="alarms_hour">الساعة (0–23)</string>
+    <string name="alarms_minute">الدقيقة</string>
+    <string name="alarms_label">الاسم</string>
+    <string name="alarms_repeat_daily">يتكرر كل يوم</string>
+    <string name="alarms_save">حفظ</string>
+    <string name="alarms_cancel">إلغاء</string>
+</resources>

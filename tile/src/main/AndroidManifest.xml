@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application>
+        <!--
+          A Quick Settings tile must be exported and guarded by BIND_QUICK_SETTINGS_TILE; that
+          permission is enforced by the system, not granted to apps. The tile is declared inactive
+          because it is a launcher, not a toggle: drawing an on/off state would be a lie.
+        -->
+        <service
+            android:name="com.dayflow.tile.DayflowTileService"
+            android:exported="true"
+            android:icon="@drawable/ic_tile"
+            android:label="@string/tile_label"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.service.quicksettings.ACTIVE_TILE"
+                android:value="false" />
+        </service>
+    </application>
+</manifest>

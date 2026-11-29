@@ -1,0 +1,5 @@
+{
+  "schemaVersion": 1,
+  "note": "Every bundled non-audio asset is registered here with its licence. Empty until assets are acquired; see docs/ASSET_ACQUISITION_MANIFEST.md.",
+  "assets": []
+}

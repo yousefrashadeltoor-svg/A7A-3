@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="library_title">المكتبة</string>
+    <string name="library_notes">المذكرات</string>
+    <string name="library_journal">اليوميات</string>
+    <string name="library_themes">المظاهر</string>
+    <string name="library_seasons">المواسم</string>
+    <string name="library_note_title">العنوان</string>
+    <string name="library_note_body">المذكرة</string>
+    <string name="library_note_save">حفظ المذكرة</string>
+    <string name="library_journal_today">تدوينة اليوم</string>
+    <string name="library_journal_prompt">ماذا حدث، وكيف كان شعورك؟</string>
+    <string name="library_journal_save">حفظ التدوينة</string>
+</resources>

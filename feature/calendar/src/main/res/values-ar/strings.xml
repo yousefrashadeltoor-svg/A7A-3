@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calendar_selected">مخطط لهذا اليوم</string>
+    <string name="calendar_empty">لا يوجد شيء مخطط. افتح «اليوم» لإضافة شيء.</string>
+</resources>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_cat_clock">Time</string>
+    <string name="widget_cat_date">Today</string>
+    <string name="widget_cat_season">Season</string>
+    <string name="widget_cat_planning">Now</string>
+    <string name="widget_cat_alarm">Alarm</string>
+    <string name="widget_cat_tasks">Tasks</string>
+    <string name="widget_cat_health">Health</string>
+    <string name="widget_cat_focus">Focus</string>
+    <string name="widget_cat_review">Review</string>
+    <string name="widget_cat_prayer">Prayer</string>
+    <string name="widget_cat_utility">Status</string>
+    <string name="widget_hint_clock">Tap to open DAYFLOW</string>
+    <string name="widget_hint_date">Gregorian · Hijri · Coptic</string>
+    <string name="widget_hint_season">Tap for the season gallery</string>
+    <string name="widget_hint_planning">Tap for the planner</string>
+    <string name="widget_hint_alarm">Tap for alarms</string>
+    <string name="widget_hint_tasks">Tap for tasks</string>
+    <string name="widget_hint_health">Tap for habits</string>
+    <string name="widget_hint_focus">Tap for focus</string>
+    <string name="widget_hint_review">Tap for the review</string>
+    <string name="widget_hint_prayer">Computed on this device</string>
+    <string name="widget_hint_utility">Tap for details</string>
+</resources>

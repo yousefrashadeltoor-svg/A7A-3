@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="library_title">Library</string>
+    <string name="library_notes">Notes</string>
+    <string name="library_journal">Journal</string>
+    <string name="library_themes">Themes</string>
+    <string name="library_seasons">Seasons</string>
+    <string name="library_note_title">Title</string>
+    <string name="library_note_body">Note</string>
+    <string name="library_note_save">Save note</string>
+    <string name="library_journal_today">Today’s entry</string>
+    <string name="library_journal_prompt">What happened, and how did it feel?</string>
+    <string name="library_journal_save">Save entry</string>
+</resources>

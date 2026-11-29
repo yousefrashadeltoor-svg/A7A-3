@@ -1,0 +1,2969 @@
+{
+  "schemaVersion": 1,
+  "catalogVersion": "2026.11.1",
+  "generatedNote": "Authoring source for OccasionCatalogData.kt and the occasion strings. Validated by scripts/catalog/validate_catalog.py.",
+  "entries": [
+    {
+      "id": "jan25",
+      "layer": "EGYPT_NATIONAL",
+      "category": "REVOLUTION",
+      "rule": {
+        "type": "fixed_gregorian",
+        "month": 1,
+        "day": 25
+      },
+      "untilRule": null,
+      "durationDays": 1,
+      "importance": "MAJOR",
+      "officialHoliday": true,
+      "egyptDayOff": true,
+      "civilDecreeDate": true,
+      "artworkKey": "jan25",
+      "seasonKey": "jan25",
+      "paletteKey": "egypt_modern",
+      "notification": {
+        "dayBeforeTime": "20:00",
+        "dayOfTime": "08:00",
+        "extraLeadDays": [],
+        "notifyOnLaterDays": false,
+        "exemptFromQuietHours": true
+      },
+      "sources": [
+        {
+          "label": "Public holiday tables for Egypt, 2026",
+          "url": "https://publicholidays.info/country/egypt/2026",
+          "retrievedOn": "2026-11-23"
+        },
+        {
+          "label": "Egypt holiday calendar 2026 (11holidays)",
+          "url": "https://11holidays.com/holidays/eg/2026",
+          "retrievedOn": "2026-11-23"
+        },
+        {
+          "label": "Egypt public holidays 2026 (checkdatetime)",
+          "url": "https://checkdatetime.com/holiday/public-holidays-in-egypt-2026/",
+          "retrievedOn": "2026-11-23"
+        },
+        {
+          "label": "Egyptian cabinet decree practice: civil observance may move to an adjacent working day",
+          "url": null,
+          "retrievedOn": null
+        }
+      ],
+      "verification": "VERIFIED",
+      "enabledByDefault": true,
+      "name": {
+        "en": "25 January Revolution and Police Day",
+        "ar": "ثورة الخامس والعشرين من يناير وعيد الشرطة"
+      },
+      "description": {
+        "en": "Marks the 2011 revolution and honours the police; a national holiday.",
+        "ar": "يحيي ذكرى ثورة 2011 ويكرم الشرطة، وهو عطلة رسمية."
+      }
+    },
+    {
+      "id": "sinai_liberation",
+      "layer": "EGYPT_NATIONAL",
+      "category": "NATIONAL_DAY",
+      "rule": {
+        "type": "fixed_gregorian",
+        "month": 4,
+        "day": 25
+      },
+      "untilRule": null,
+      "durationDays": 1,
+      "importance": "MAJOR",
+      "officialHoliday": true,
+      "egyptDayOff": true,
+      "civilDecreeDate": false,
+      "artworkKey": "sinai_liberation",
+      "seasonKey": "sinai_liberation",
+      "paletteKey": "sinai_sand",
+      "notification": {
+        "dayBeforeTime": "20:00",
+        "dayOfTime": "08:00",
+        "extraLeadDays": [],
+        "notifyOnLaterDays": false,
+        "exemptFromQuietHours": true
+      },
+      "sources": [
+        {
+          "label": "Public holiday tables for Egypt, 2026",
+          "url": "https://publicholidays.info/country/egypt/2026",
+          "retrievedOn": "2026-11-23"
+        },
+        {
+          "label": "Egypt holiday calendar 2026 (11holidays)",
+          "url": "https://11holidays.com/holidays/eg/2026",
+          "retrievedOn": "2026-11-23"
+        },
+        {
+          "label": "Egypt public holidays 2026 (checkdatetime)",
+          "url": "https://checkdatetime.com/holiday/public-holidays-in-egypt-2026/",
+          "retrievedOn": "2026-11-23"
+        }
+      ],
+      "verification": "VERIFIED",
+      "enabledByDefault": true,
+      "name": {
+        "en": "Sinai Liberation Day",
+        "ar": "عيد تحرير سيناء"
+      },
+      "description": {
+        "en": "Commemorates the return of the Sinai Peninsula to Egyptian sovereignty in 1982.",
+        "ar": "يحيي ذكرى عودة شبه جزيرة سيناء إلى السيادة المصرية عام 1982."
+      }
+    },
+    {
+      "id": "labour_day",
+      "layer": "EGYPT_NATIONAL",
+      "category": "PROFESSIONAL_DAY",
+      "rule": {
+        "type": "fixed_gregorian",
+        "month": 5,
+        "day": 1
+      },
+      "untilRule": null,
+      "durationDays": 1,
+      "importance": "MAJOR",
+      "officialHoliday": true,
+      "egyptDayOff": true,
+      "civilDecreeDate": true,
+      "artworkKey": "labour_day",
+      "seasonKey": "labour_day",
+      "paletteKey": "egypt_modern",
+      "notification": {
+        "dayBeforeTime": "20:00",
+        "dayOfTime": "08:00",
+        "extraLeadDays": [],
+        "notifyOnLaterDays": false,
+        "exemptFromQuietHours": true
+      },
+      "sources": [
+        {
+          "label": "Public holiday tables for Egypt, 2026",
+          "url": "https://publicholidays.info/country/egypt/2026",
+          "retrievedOn": "2026-11-23"
+        },
+        {
+          "label": "Egypt public holidays 2026 (checkdatetime)",
+          "url": "https://checkdatetime.com/holiday/public-holidays-in-egypt-2026/",
+          "retrievedOn": "2026-11-23"
+        },
+        {
+          "label": "Egyptian cabinet decree practice: civil observance may move to an adjacent working day",
+          "url": null,
+          "retrievedOn": null
+        }
+      ],
+      "verification": "VERIFIED",
+      "enabledByDefault": true,
+      "name": {
+        "en": "Labour Day",
+        "ar": "عيد العمال"
+      },
+      "description": {
+        "en": "A national holiday for workers, observed on 1 May.",
+        "ar": "عطلة رسمية للعمال، تُحتفل في الأول من مايو."
+      }
+    },
+    {
+      "id": "evacuation_day",
+      "layer": "EGYPT_NATIONAL",
+      "category": "NATIONAL_DAY",
+      "rule": {
+        "type": "fixed_gregorian",
+        "month": 6,
+        "day": 18
+      },
+      "untilRule": null,
+      "durationDays": 1,
+      "importance": "STANDARD",
+      "officialHoliday": true,
+      "egyptDayOff": false,
+      "civilDecreeDate": false,
+      "artworkKey": "evacuation_day",
+      "seasonKey": null,
+      "paletteKey": "neutral",
+      "notification": {
+        "dayBeforeTime": "20:00",
+        "dayOfTime": "08:00",
+        "extraLeadDays": [],
+        "notifyOnLaterDays": false,
+        "exemptFromQuietHours": false
+      },
+      "sources": [
+        {
+          "label": "Governorate national-day observances (widely published locally)",
+          "url": null,
+          "retrievedOn": null
+        }
+      ],
+      "verification": "PARTIAL",
+      "enabledByDefault": true,
+      "name": {
+        "en": "Evacuation Day",
+        "ar": "عيد الجلاء"
+      },
+      "description": {
+        "en": "Commemorates the withdrawal of British forces from Egypt in 1956.",
+        "ar": "يحيي ذكرى جلاء القوات البريطانية عن مصر عام 1956."
+      }
+    },
+    {
+      "id": "jun30",
+      "layer": "EGYPT_NATIONAL",
+      "category": "REVOLUTION",
+      "rule": {
+        "type": "fixed_gregorian",
+        "month": 6,
+        "day": 30
+      },
+      "untilRule": null,
+      "durationDays": 1,
+      "importance": "MAJOR",
+      "officialHoliday": true,
+      "egyptDayOff": true,
+      "civilDecreeDate": true,
+      "artworkKey": "jun30",
+      "seasonKey": "jun30",
+      "paletteKey": "egypt_modern",
+      "notification": {
+        "dayBeforeTime": "20:00",
+        "dayOfTime": "08:00",
+        "extraLeadDays": [],
+        "notifyOnLaterDays": false,
+        "exemptFromQuietHours": true
+      },
+      "sources": [
+        {
+          "label": "Public holiday tables for Egypt, 2026",
+          "url": "https://publicholidays.info/country/egypt/2026",
+          "retrievedOn": "2026-11-23"
+        },
+        {
+          "label": "Egypt public holidays 2026 (checkdatetime)",
+          "url": "https://checkdatetime.com/holiday/public-holidays-in-egypt-2026/",
+          "retrievedOn": "2026-11-23"
+        },
+        {
+          "label": "Egyptian cabinet decree practice: civil observance may move to an adjacent working day",
+          "url": null,
+          "retrievedOn": null
+        }
+      ],
+      "verification": "VERIFIED",
+      "enabledByDefault": true,
+      "name": {
+        "en": "30 June Revolution",
+        "ar": "ثورة الثلاثين من يونيو"
+      },
+      "description": {
+        "en": "Marks the 2013 mass movement; a national holiday.",
+        "ar": "يحيي ذكرى حركة الثلاثين من يونيو 2013، وهو عطلة رسمية."
+      }
+    },
+    {
+      "id": "jul23",
+      "layer": "EGYPT_NATIONAL",
+      "category": "REVOLUTION",
+      "rule": {
+        "type": "fixed_gregorian",
+        "month": 7,
+        "day": 23
+      },
+      "untilRule": null,
+      "durationDays": 1,
+      "importance": "MAJOR",
+      "officialHoliday": true,
+      "egyptDayOff": true,
+      "civilDecreeDate": false,
+      "artworkKey": "jul23",
+      "seasonKey": "jul23",
+      "paletteKey": "egypt_modern",
+      "notification": {
+        "dayBeforeTime": "20:00",
+        "dayOfTime": "08:00",
+        "extraLeadDays": [],
+        "notifyOnLaterDays": false,
+        "exemptFromQuietHours": true
+      },
+      "sources": [
+        {
+          "label": "Public holiday tables for Egypt, 2026",
+          "url": "https://publicholidays.info/country/egypt/2026",
+          "retrievedOn": "2026-11-23"
+        },
+        {
+          "label": "Egypt holiday calendar 2026 (11holidays)",
+          "url": "https://11holidays.com/holidays/eg/2026",
+          "retrievedOn": "2026-11-23"
+        },
+        {
+          "label": "Egypt public holidays 2026 (checkdatetime)",
+          "url": "https://checkdatetime.com/holiday/public-holidays-in-egypt-2026/",
+          "retrievedOn": "2026-11-23"
+        }
+      ],
+      "verification": "VERIFIED",
+      "enabledByDefault": true,
+      "name": {
+        "en": "23 July Revolution Day",
+        "ar": "عيد ثورة الثالث والعشرين من يوليو"
+      },
+      "description": {
+        "en": "Egypt's national day, marking the 1952 revolution.",
+        "ar": "العيد القومي لمصر، ويحيي ذكرى ثورة 1952."
+      }
+    },
+    {
+      "id": "armed_forces_day",
+      "layer": "EGYPT_NATIONAL",
+      "category": "MILITARY_COMMEMORATION",
+      "rule": {
+        "type": "fixed_gregorian",
+        "month": 10,
+        "day": 6
+      },
+      "untilRule": null,
+      "durationDays": 1,
+      "importance": "MAJOR",
+      "officialHoliday": true,
+      "egyptDayOff": true,
+      "civilDecreeDate": true,
+      "artworkKey": "armed_forces_day",
+      "seasonKey": "october_victory",
+      "paletteKey": "october_earth",
+      "notification": {
+        "dayBeforeTime": "20:00",
+        "dayOfTime": "08:00",
+        "extraLeadDays": [],
+        "notifyOnLaterDays": false,
+        "exemptFromQuietHours": true
+      },
+      "sources": [
+        {
+          "label": "Public holiday tables for Egypt, 2026",
+          "url": "https://publicholidays.info/country/egypt/2026",
+          "retrievedOn": "2026-11-23"
+        },
+        {
+          "label": "Egypt holiday calendar 2026 (11holidays)",
+          "url": "https://11holidays.com/holidays/eg/2026",
+          "retrievedOn": "2026-11-23"
+        },
+        {
+          "label": "Egypt public holidays 2026 (checkdatetime)",
+          "url": "https://checkdatetime.com/holiday/public-holidays-in-egypt-2026/",
+          "retrievedOn": "2026-11-23"
+        },
+        {
+          "label": "Egyptian cabinet decree practice: civil observance may move to an adjacent working day",
+          "url": null,
+          "retrievedOn": null
+        }
+      ],
+      "verification": "VERIFIED",
+      "enabledByDefault": true,
+      "name": {
+        "en": "Armed Forces Day (6 October)",
+        "ar": "عيد القوات المسلحة (السادس من أكتوبر)"
+      },
+      "description": {
+        "en": "Commemorates the 1973 October War; a national holiday.",
+        "ar": "يحيي ذكرى حرب أكتوبر 1973، وهو عطلة رسمية."
+      }
+    },
+    {
+      "id": "suez_resistance_day",
+      "layer": "GOVERNORATE",
+      "category": "GOVERNORATE_DAY",
+      "rule": {
+        "type": "fixed_gregorian",
+        "month": 10,
+        "day": 24
+      },
+      "untilRule": null,
+      "durationDays": 1,
+      "importance": "MINOR",
+      "officialHoliday": false,
+      "egyptDayOff": false,
+      "civilDecreeDate": false,
+      "artworkKey": "suez_resistance_day",
+      "seasonKey": null,
+      "paletteKey": "egypt_modern",
+      "notification": {
+        "dayBeforeTime": "20:00",
+        "dayOfTime": "08:00",
+        "extraLeadDays": [],
+        "notifyOnLaterDays": false,
+        "exemptFromQuietHours": false
+      },
+      "sources": [
+        {
+          "label": "Governorate national-day observances (widely published locally)",
+          "url": null,
+          "retrievedOn": null
+        }
+      ],
+      "verification": "PARTIAL",
+      "enabledByDefault": true,
+      "name": {
+        "en": "Suez Popular Resistance Day",
+        "ar": "عيد المقاومة الشعبية بالسويس"
+      },
+      "description": {
+        "en": "A Suez governorate observance of the 1973 popular resistance.",
+        "ar": "احتفال بمحافظة السويس بذكرى المقاومة الشعبية عام 1973."
+      }
+    },
+    {
+      "id": "port_said_victory",
+      "layer": "GOVERNORATE",
+      "category": "GOVERNORATE_DAY",
+      "rule": {
+        "type": "fixed_gregorian",
+        "month": 12,
+        "day": 23
+      },
+      "untilRule": null,
+      "durationDays": 1,
+      "importance": "MINOR",
+      "officialHoliday": false,
+      "egyptDayOff": false,
+      "civilDecreeDate": false,
+      "artworkKey": "port_said_victory",
+      "seasonKey": null,
+      "paletteKey": "egypt_modern",
+      "notification": {
+        "dayBeforeTime": "20:00",
+        "dayOfTime": "08:00",
+        "extraLeadDays": [],
+        "notifyOnLaterDays": false,
+        "exemptFromQuietHours": false
+      },
+      "sources": [
+        {
+          "label": "Governorate national-day observances (widely published locally)",
+          "url": null,
+          "retrievedOn": null
+        }
+      ],
+      "verification": "PARTIAL",
+      "enabledByDefault": true,
+      "name": {
+        "en": "Port Said Victory Day",
+        "ar": "عيد النصر ببورسعيد"
+      },
+      "description": {
+        "en": "A Port Said observance marking the 1956 resistance.",
+        "ar": "احتفال ببورسعيد بذكرى صمود 1956."
+      }
+    },
+    {
+      "id": "alexandria_day",
+      "layer": "GOVERNORATE",
+      "category": "GOVERNORATE_DAY",
+      "rule": {
+        "type": "fixed_gregorian",
+        "month": 7,
+        "day": 26
+      },
+      "untilRule": null,
+      "durationDays": 1,
+      "importance": "MINOR",
+      "officialHoliday": false,
+      "egyptDayOff": false,
+      "civilDecreeDate": false,
+      "artworkKey": "alexandria_day",
+      "seasonKey": null,
+      "paletteKey": "nile_blue",
+      "notification": {
+        "dayBeforeTime": "20:00",
+        "dayOfTime": "08:00",
+        "extraLeadDays": [],
+        "notifyOnLaterDays": false,
+        "exemptFromQuietHours": false
+      },
+      "sources": [
+        {
+          "label": "Governorate national-day observances (widely published locally)",
+          "url": null,
+          "retrievedOn": null
+        }
+      ],
+      "verification": "PARTIAL",
+      "enabledByDefault": true,
+      "name": {
+        "en": "Alexandria National Day",
+        "ar": "العيد القومي للإسكندرية"
+      },
+      "description": {
+        "en": "Alexandria's governorate day, marking the departure of King Farouk in 1952.",
+        "ar": "العيد القومي لمحافظة الإسكندرية، ويحيي ذكرى سفر الملك فاروق عام 1952."
+      }
+    },
+    {
+      "id": "ismailia_day",
+      "layer": "GOVERNORATE",
+      "category": "GOVERNORATE_DAY",
+      "rule": {
+        "type": "fixed_gregorian",
+        "month": 10,
+        "day": 16
+      },
+      "untilRule": null,
+      "durationDays": 1,
+      "importance": "MINOR",
+      "officialHoliday": false,
+      "egyptDayOff": false,
+      "civilDecreeDate": false,
+      "artworkKey": "ismailia_day",
+      "seasonKey": null,
+      "paletteKey": "nile_blue",
+      "notification": {
+        "dayBeforeTime": "20:00",
+        "dayOfTime": "08:00",
+        "extraLeadDays": [],
+        "notifyOnLaterDays": false,
+        "exemptFromQuietHours": false
+      },
+      "sources": [
+        {
+          "label": "Governorate national-day observances (widely published locally)",
+          "url": null,
+          "retrievedOn": null
+        }
+      ],
+      "verification": "UNVERIFIED",
+      "enabledByDefault": false,
+      "name": {
+        "en": "Ismailia Governorate Day",
+        "ar": "العيد القومي للإسماعيلية"
+      },
+      "description": {
+        "en": "Ismailia's governorate day. The published date has not been confirmed against an official source yet.",
+        "ar": "العيد القومي لمحافظة الإسماعيلية. لم يُتحقق بعد من التاريخ المنشور مقابل مصدر رسمي."
+      }
+    },
+    {
+      "id": "mothers_day",
+      "layer": "EGYPT_NATIONAL",
+      "category": "FAMILY_DAY",
+      "rule": {
+        "type": "fixed_gregorian",
+        "month": 3,
+        "day": 21
+      },
+      "untilRule": null,
+      "durationDays": 1,
+      "importance": "MAJOR",
+      "officialHoliday": false,
+      "egyptDayOff": false,
+      "civilDecreeDate": false,
+      "artworkKey": "mothers_day",
+      "seasonKey": "mothers_day",
+      "paletteKey": "mothers_rose",
+      "notification": {
+        "dayBeforeTime": "20:00",
+        "dayOfTime": "08:00",
+        "extraLeadDays": [],
+        "notifyOnLaterDays": false,
+        "exemptFromQuietHours": false
+      },
+      "sources": [
+        {
+          "label": "Governorate national-day observances (widely published locally)",
+          "url": null,
+          "retrievedOn": null
+        }
+      ],
+      "verification": "PARTIAL",
+      "enabledByDefault": true,
+      "name": {
+        "en": "Mother's Day",
+        "ar": "عيد الأم"
+      },
+      "description": {
+        "en": "Egypt's Mother's Day, observed on 21 March.",
+        "ar": "عيد الأم في مصر، ويُحتفل به في الحادي والعشرين من مارس."
+      }
+    },
+    {
+      "id": "teachers_day_eg",
+      "layer": "EGYPT_NATIONAL",
+      "category": "PROFESSIONAL_DAY",
+      "rule": {
+        "type": "fixed_gregorian",
+        "month": 3,
+        "day": 21
+      },
+      "untilRule": null,
+      "durationDays": 1,
+      "importance": "MINOR",
+      "officialHoliday": false,
+      "egyptDayOff": false,
+      "civilDecreeDate": false,
+      "artworkKey": "teachers_day_eg",
+      "seasonKey": null,
+      "paletteKey": "neutral",
+      "notification": {
+        "dayBeforeTime": "20:00",
+        "dayOfTime": "08:00",
+        "extraLeadDays": [],
+        "notifyOnLaterDays": false,
+        "exemptFromQuietHours": false
+      },
+      "sources": [
+        {
+          "label": "Governorate national-day observances (widely published locally)",
+          "url": null,
+          "retrievedOn": null
+        }
+      ],
+      "verification": "UNVERIFIED",
+      "enabledByDefault": false,
+      "name": {
+        "en": "Teachers' Day (Egypt)",
+        "ar": "عيد المعلم"
+      },
+      "description": {
+        "en": "An Egyptian teachers' observance; the exact national date is unverified, so it ships disabled.",
+        "ar": "احتفال مصري بالمعلم؛ التاريخ الوطني الدقيق غير متحقق، لذلك يأتي معطلًا."
+      }
+    },
+    {
+      "id": "doctors_day_eg",
+      "layer": "EGYPT_NATIONAL",
+      "category": "PROFESSIONAL_DAY",
+      "rule": {
+        "type": "fixed_gregorian",
+        "month": 3,
+        "day": 18
+      },
+      "untilRule": null,
+      "durationDays": 1,
+      "importance": "MINOR",
+      "officialHoliday": false,
+      "egyptDayOff": false,
+      "civilDecreeDate": false,
+      "artworkKey": "doctors_day_eg",
+      "seasonKey": null,
+      "paletteKey": "neutral",
+      "notification": {
+        "dayBeforeTime": "20:00",
+        "dayOfTime": "08:00",
+        "extraLeadDays": [],
+        "notifyOnLaterDays": false,
+        "exemptFromQuietHours": false
+      },
+      "sources": [
+        {
+          "label": "Governorate national-day observances (widely published locally)",
+          "url": null,
+          "retrievedOn": null
+        }
+      ],
+      "verification": "UNVERIFIED",
+      "enabledByDefault": false,
+      "name": {
+        "en": "Doctors' Day (Egypt)",
+        "ar": "عيد الطبيب"
+      },
+      "description": {
+        "en": "An Egyptian doctors' observance; the exact national date is unverified, so it ships disabled.",
+        "ar": "احتفال مصري بالطبيب؛ التاريخ الوطني الدقيق غير متحقق، لذلك يأتي معطلًا."
+      }
+    },
+    {
+      "id": "orphans_day_eg",
+      "layer": "EGYPT_NATIONAL",
+      "category": "FAMILY_DAY",
+      "rule": {
+        "type": "fixed_gregorian",
+        "month": 4,
+        "day": 5
+      },
+      "untilRule": null,
+      "durationDays": 1,
+      "importance": "MINOR",
+      "officialHoliday": false,
+      "egyptDayOff": false,
+      "civilDecreeDate": false,
+      "artworkKey": "orphans_day_eg",
+      "seasonKey": null,
+      "paletteKey": "neutral",
+      "notification": {
+        "dayBeforeTime": "20:00",
+        "dayOfTime": "08:00",
+        "extraLeadDays": [],
+        "notifyOnLaterDays": false,
+        "exemptFromQuietHours": false
+      },
+      "sources": [
+        {
+          "label": "Governorate national-day observances (widely published locally)",
+          "url": null,
+          "retrievedOn": null
+        }
+      ],
+      "verification": "UNVERIFIED",
+      "enabledByDefault": false,
+      "name": {
+        "en": "Orphan's Day (Egypt)",
+        "ar": "يوم اليتيم"
+      },
+      "description": {
+        "en": "An Egyptian observance for orphaned children; the national date is unverified, so it ships disabled.",
+        "ar": "احتفال مصري بأطفال الأيتام؛ التاريخ الوطني غير متحقق، لذلك يأتي معطلًا."
+      }
+    },
+    {
+      "id": "wafaa_el_nil",
+      "layer": "SEASONAL_CULTURAL",
+      "category": "AGRICULTURAL",
+      "rule": {
+        "type": "fixed_gregorian",
+        "month": 8,
+        "day": 15
+      },
+      "untilRule": null,
+      "durationDays": 1,
+      "importance": "STANDARD",
+      "officialHoliday": false,
+      "egyptDayOff": false,
+      "civilDecreeDate": false,
+      "artworkKey": "wafaa_el_nil",
+      "seasonKey": "wafaa_el_nil",
+      "paletteKey": "nile_blue",
+      "notification": {
+        "dayBeforeTime": "20:00",
+        "dayOfTime": "08:00",
+        "extraLeadDays": [],
+        "notifyOnLaterDays": false,
+        "exemptFromQuietHours": false
+      },
+      "sources": [
+        {
+          "label": "Egypt holiday calendar 2026 (11holidays)",
+          "url": "https://11holidays.com/holidays/eg/2026",
+          "retrievedOn": "2026-11-23"
+        }
+      ],
+      "verification": "PARTIAL",
+      "enabledByDefault": true,
+      "name": {
+        "en": "Wafaa El-Nil (Flooding of the Nile)",
+        "ar": "وفاء النيل"
+      },
+      "description": {
+        "en": "The traditional Nile flood festival, still observed along the river.",
+        "ar": "عيد وفاء النيل التقليدي، ولا يزال يُحتفل به على ضفاف النهر."
+      }
+    },
+    {
+      "id": "islamic_new_year",
+      "layer": "ISLAMIC",
+      "category": "RELIGIOUS_FEAST",
+      "rule": {
+        "type": "fixed_hijri",
+        "month": 1,
+        "day": 1
+      },
+      "untilRule": null,
+      "durationDays": 1,
+      "importance": "MAJOR",
+      "officialHoliday": true,
+      "egyptDayOff": true,
+      "civilDecreeDate": false,
+      "artworkKey": "islamic_new_year",
+      "seasonKey": "islamic_new_year",
+      "paletteKey": "hijri_quiet",
+      "notification": {
+        "dayBeforeTime": "20:00",
+        "dayOfTime": "08:00",
+        "extraLeadDays": [],
+        "notifyOnLaterDays": false,
+        "exemptFromQuietHours": true
+      },
+      "sources": [
+        {
+          "label": "Rule-based: Hijri calendar via Umm al-Qura table with user sighting settings",
+          "url": null,
+          "retrievedOn": null
+        },
+        {
+          "label": "Public holiday tables for Egypt, 2026",
+          "url": "https://publicholidays.info/country/egypt/2026",
+          "retrievedOn": "2026-11-23"
+        }
+      ],
+      "verification": "PARTIAL",
+      "enabledByDefault": true,
+      "name": {
+        "en": "Islamic New Year",
+        "ar": "رأس السنة الهجرية"
+      },
+      "description": {
+        "en": "The first day of Muharram; a national holiday.",
+        "ar": "أول أيام شهر محرم، وهو عطلة رسمية."
+      }
+    },
+    {
+      "id": "ashura",
+      "layer": "ISLAMIC",
+      "category": "RELIGIOUS_COMMEMORATION",
+      "rule": {
+        "type": "fixed_hijri",
+        "month": 1,
+        "day": 10
+      },
+      "untilRule": null,
+      "durationDays": 1,
+      "importance": "STANDARD",
+      "officialHoliday": false,
+      "egyptDayOff": false,
+      "civilDecreeDate": false,
+      "artworkKey": "ashura",
+      "seasonKey": null,
+      "paletteKey": "hijri_quiet",
+      "notification": {
+        "dayBeforeTime": "20:00",
+        "dayOfTime": "08:00",
+        "extraLeadDays": [],
+        "notifyOnLaterDays": false,
+        "exemptFromQuietHours": false
+      },
+      "sources": [
+        {
+          "label": "Rule-based: Hijri calendar via Umm al-Qura table with user sighting settings",
+          "url": null,
+          "retrievedOn": null
+        }
+      ],
+      "verification": "PARTIAL",
+      "enabledByDefault": true,
+      "name": {
+        "en": "Ashura",
+        "ar": "يوم عاشوراء"
+      },
+      "description": {
+        "en": "The tenth of Muharram, a day of fasting and remembrance.",
+        "ar": "العاشر من محرم، يوم صيام وذكر."
+      }
+    },
+    {
+      "id": "mawlid",
+      "layer": "ISLAMIC",
+      "category": "RELIGIOUS_FEAST",
+      "rule": {
+        "type": "fixed_hijri",
+        "month": 3,
+        "day": 12
+      },
+      "untilRule": null,
+      "durationDays": 1,
+      "importance": "MAJOR",
+      "officialHoliday": true,
+      "egyptDayOff": true,
+      "civilDecreeDate": false,
+      "artworkKey": "mawlid",
+      "seasonKey": "mawlid",
+      "paletteKey": "mawlid_lantern",
+      "notification": {
+        "dayBeforeTime": "20:00",
+        "dayOfTime": "08:00",
+        "extraLeadDays": [],
+        "notifyOnLaterDays": false,
+        "exemptFromQuietHours": true
+      },
+      "sources": [
+        {
+          "label": "Rule-based: Hijri calendar via Umm al-Qura table with user sighting settings",
+          "url": null,
+          "retrievedOn": null
+        },
+        {
+          "label": "Public holiday tables for Egypt, 2026",
+          "url": "https://publicholidays.info/country/egypt/2026",
+          "retrievedOn": "2026-11-23"
+        }
+      ],
+      "verification": "PARTIAL",
+      "enabledByDefault": true,
+      "name": {
+        "en": "Prophet Muhammad's Birthday (Mawlid)",
+        "ar": "المولد النبوي الشريف"
+      },
+      "description": {
+        "en": "The twelfth of Rabi' al-Awwal; a national holiday.",
+        "ar": "الثاني عشر من ربيع الأول، وهو عطلة رسمية."
+      }
+    },
+    {
+      "id": "isra_miraj",
+      "layer": "ISLAMIC",
+      "category": "RELIGIOUS_COMMEMORATION",
+      "rule": {
+        "type": "fixed_hijri",
+        "month": 7,
+        "day": 27
+      },
+      "untilRule": null,
+      "durationDays": 1,
+      "importance": "STANDARD",
+      "officialHoliday": false,
+      "egyptDayOff": false,
+      "civilDecreeDate": false,
+      "artworkKey": "isra_miraj",
+      "seasonKey": "isra_miraj",
+      "paletteKey": "hijri_quiet",
+      "notification": {
+        "dayBeforeTime": "20:00",
+        "dayOfTime": "08:00",
+        "extraLeadDays": [],
+        "notifyOnLaterDays": false,
+        "exemptFromQuietHours": false
+      },
+      "sources": [
+        {
+          "label": "Rule-based: Hijri calendar via Umm al-Qura table with user sighting settings",
+          "url": null,
+          "retrievedOn": null
+        }
+      ],
+      "verification": "PARTIAL",
+      "enabledByDefault": true,
+      "name": {
+        "en": "Isra and Mi'raj",
+        "ar": "الإسراء والمعراج"
+      },
+      "description": {
+        "en": "The twenty-seventh of Rajab, marking the night journey.",
+        "ar": "السابع والعشرون من رجب، وفيه ليلة الإسراء والمعراج."
+      }
+    },
+    {
+      "id": "mid_shaban",
+      "layer": "ISLAMIC",
+      "category": "RELIGIOUS_COMMEMORATION",
+      "rule": {
+        "type": "fixed_hijri",
+        "month": 8,
+        "day": 15
+      },
+      "untilRule": null,
+      "durationDays": 1,
+      "importance": "MINOR",
+      "officialHoliday": false,
+      "egyptDayOff": false,
+      "civilDecreeDate": false,
+      "artworkKey": "mid_shaban",
+      "seasonKey": null,
+      "paletteKey": "hijri_quiet",
+      "notification": {
+        "dayBeforeTime": "20:00",
+        "dayOfTime": "08:00",
+        "extraLeadDays": [],
+        "notifyOnLaterDays": false,
+        "exemptFromQuietHours": false
+      },
+      "sources": [
+        {
+          "label": "Rule-based: Hijri calendar via Umm al-Qura table with user sighting settings",
+          "url": null,
+          "retrievedOn": null
+        }
+      ],
+      "verification": "PARTIAL",
+      "enabledByDefault": true,
+      "name": {
+        "en": "Mid-Sha'ban",
+        "ar": "ليلة النصف من شعبان"
+      },
+      "description": {
+        "en": "The middle of Sha'ban, observed by many as a night of prayer.",
+        "ar": "منتصف شعبان، ويُحييه كثيرون بالصلاة والذكر."
+      }
+    },
+    {
+      "id": "ramadan",
+      "layer": "ISLAMIC",
+      "category": "RELIGIOUS_FAST",
+      "rule": {
+        "type": "fixed_hijri",
+        "month": 9,
+        "day": 1
+      },
+      "untilRule": null,
+      "durationDays": 1,
+      "importance": "MAJOR",
+      "officialHoliday": false,
+      "egyptDayOff": false,
+      "civilDecreeDate": false,
+      "artworkKey": "ramadan",
+      "seasonKey": "ramadan",
+      "paletteKey": "ramadan_night",
+      "notification": {
+        "dayBeforeTime": "20:00",
+        "dayOfTime": "08:00",
+        "extraLeadDays": [
+          7,
+          3
+        ],
+        "notifyOnLaterDays": true,
+        "exemptFromQuietHours": false
+      },
+      "sources": [
+        {
+          "label": "Rule-based: Hijri calendar via Umm al-Qura table with user sighting settings",
+          "url": null,
+          "retrievedOn": null
+        }
+      ],
+      "verification": "PARTIAL",
+      "enabledByDefault": true,
+      "name": {
+        "en": "First day of Ramadan",
+        "ar": "أول أيام شهر رمضان"
+      },
+      "description": {
+        "en": "The beginning of the month of fasting.",
+        "ar": "بداية شهر الصيام."
+      }
+    },
+    {
+      "id": "laylat_al_qadr",
+      "layer": "ISLAMIC",
+      "category": "RELIGIOUS_COMMEMORATION",
+      "rule": {
+        "type": "fixed_hijri",
+        "month": 9,
+        "day": 27
+      },
+      "untilRule": null,
+      "durationDays": 1,
+      "importance": "MAJOR",
+      "officialHoliday": false,
+      "egyptDayOff": false,
+      "civilDecreeDate": false,
+      "artworkKey": "laylat_al_qadr",
+      "seasonKey": null,
+      "paletteKey": "ramadan_night",
+      "notification": {
+        "dayBeforeTime": "20:00",
+        "dayOfTime": "08:00",
+        "extraLeadDays": [],
+        "notifyOnLaterDays": false,
+        "exemptFromQuietHours": false
+      },
+      "sources": [
+        {
+          "label": "Rule-based: Hijri calendar via Umm al-Qura table with user sighting settings",
+          "url": null,
+          "retrievedOn": null
+        }
+      ],
+      "verification": "PARTIAL",
+      "enabledByDefault": true,
+      "name": {
+        "en": "Laylat al-Qadr (27th night)",
+        "ar": "ليلة القدر (الليلة السابعة والعشرون)"
+      },
+      "description": {
+        "en": "The most commonly observed of the odd nights of the last ten days; the app also marks the other odd nights.",
+        "ar": "أشهر ليالي الوتر في العشر الأواخر، ويعلّم التطبيق بقية ليالي الوتر أيضًا."
+      }
+    },
+    {
+      "id": "eid_al_fitr",
+      "layer": "ISLAMIC",
+      "category": "RELIGIOUS_FEAST",
+      "rule": {
+        "type": "fixed_hijri",
+        "month": 10,
+        "day": 1
+      },
+      "untilRule": null,
+      "durationDays": 3,
+      "importance": "MAJOR",
+      "officialHoliday": true,
+      "egyptDayOff": true,
+      "civilDecreeDate": true,
+      "artworkKey": "eid_al_fitr",
+      "seasonKey": "eid_al_fitr",
+      "paletteKey": "eid_fitr_gold",
+      "notification": {
+        "dayBeforeTime": "20:00",
+        "dayOfTime": "08:00",
+        "extraLeadDays": [
+          3
+        ],
+        "notifyOnLaterDays": true,
+        "exemptFromQuietHours": true
+      },
+      "sources": [
+        {
+          "label": "Rule-based: Hijri calendar via Umm al-Qura table with user sighting settings",
+          "url": null,
+          "retrievedOn": null
+        },
+        {
+          "label": "Public holiday tables for Egypt, 2026",
+          "url": "https://publicholidays.info/country/egypt/2026",
+          "retrievedOn": "2026-11-23"
+        },
+        {
+          "label": "Egyptian cabinet decree practice: civil observance may move to an adjacent working day",
+          "url": null,
+          "retrievedOn": null
+        }
+      ],
+      "verification": "PARTIAL",
+      "enabledByDefault": true,
+      "name": {
+        "en": "Eid al-Fitr",
+        "ar": "عيد الفطر المبارك"
+      },
+      "description": {
+        "en": "Three days marking the end of Ramadan.",
+        "ar": "ثلاثة أيام تحتفل بانتهاء شهر رمضان."
+      }
+    },
+    {
+      "id": "dhul_hijjah_first_ten",
+      "layer": "ISLAMIC",
+      "category": "RELIGIOUS_COMMEMORATION",
+      "rule": {
+        "type": "fixed_hijri",
+        "month": 12,
+        "day": 1
+      },
+      "untilRule": null,
+      "durationDays": 10,
+      "importance": "STANDARD",
+      "officialHoliday": false,
+      "egyptDayOff": false,
+      "civilDecreeDate": false,
+      "artworkKey": "dhul_hijjah_first_ten",
+      "seasonKey": null,
+      "paletteKey": "eid_adha_green",
+      "notification": {
+        "dayBeforeTime": "20:00",
+        "dayOfTime": "08:00",
+        "extraLeadDays": [],
+        "notifyOnLaterDays": false,
+        "exemptFromQuietHours": false
+      },
+      "sources": [
+        {
+          "label": "Rule-based: Hijri calendar via Umm al-Qura table with user sighting settings",
+          "url": null,
+          "retrievedOn": null
+        }
+      ],
+      "verification": "PARTIAL",
+      "enabledByDefault": true,
+      "name": {
+        "en": "First ten days of Dhul-Hijjah",
+        "ar": "العشر الأوائل من ذي الحجة"
+      },
+      "description": {
+        "en": "Ten days of fasting, charity and remembrance before Eid al-Adha.",
+        "ar": "عشرة أيام من الصيام والصدقة والذكر قبل عيد الأضحى."
+      }
+    },
+    {
+      "id": "arafah",
+      "layer": "ISLAMIC",
+      "category": "RELIGIOUS_FAST",
+      "rule": {
+        "type": "fixed_hijri",
+        "month": 12,
+        "day": 9
+      },
+      "untilRule": null,
+      "durationDays": 1,
+      "importance": "MAJOR",
+      "officialHoliday": true,
+      "egyptDayOff": true,
+      "civilDecreeDate": false,
+      "artworkKey": "arafah",
+      "seasonKey": "eid_al_adha",
+      "paletteKey": "eid_adha_green",
+      "notification": {
+        "dayBeforeTime": "20:00",
+        "dayOfTime": "08:00",
+        "extraLeadDays": [],
+        "notifyOnLaterDays": false,
+        "exemptFromQuietHours": true
+      },
+      "sources": [
+        {
+          "label": "Rule-based: Hijri calendar via Umm al-Qura table with user sighting settings",
+          "url": null,
+          "retrievedOn": null
+        },
+        {
+          "label": "Public holiday tables for Egypt, 2026",
+          "url": "https://publicholidays.info/country/egypt/2026",
+          "retrievedOn": "2026-11-23"
+        }
+      ],
+      "verification": "PARTIAL",
+      "enabledByDefault": true,
+      "name": {
+        "en": "Day of Arafah",
+        "ar": "يوم عرفة"
+      },
+      "description": {
+        "en": "The ninth of Dhul-Hijjah, the day before Eid al-Adha; a national holiday.",
+        "ar": "التاسع من ذي الحجة، ويسبق عيد الأضحى، وهو عطلة رسمية."
+      }
+    },
+    {
+      "id": "eid_al_adha",
+      "layer": "ISLAMIC",
+      "category": "RELIGIOUS_FEAST",
+      "rule": {
+        "type": "fixed_hijri",
+        "month": 12,
+        "day": 10
+      },
+      "untilRule": null,
+      "durationDays": 4,
+      "importance": "MAJOR",
+      "officialHoliday": true,
+      "egyptDayOff": true,
+      "civilDecreeDate": true,
+      "artworkKey": "eid_al_adha",
+      "seasonKey": "eid_al_adha",
+      "paletteKey": "eid_adha_green",
+      "notification": {
+        "dayBeforeTime": "20:00",
+        "dayOfTime": "08:00",
+        "extraLeadDays": [
+          3
+        ],
+        "notifyOnLaterDays": true,
+        "exemptFromQuietHours": true
+      },
+      "sources": [
+        {
+          "label": "Rule-based: Hijri calendar via Umm al-Qura table with user sighting settings",
+          "url": null,
+          "retrievedOn": null
+        },
+        {
+          "label": "Public holiday tables for Egypt, 2026",
+          "url": "https://publicholidays.info/country/egypt/2026",
+          "retrievedOn": "2026-11-23"
+        },
+        {
+          "label": "Egyptian cabinet decree practice: civil observance may move to an adjacent working day",
+          "url": null,
+          "retrievedOn": null
+        }
+      ],
+      "verification": "PARTIAL",
+      "enabledByDefault": true,
+      "name": {
+        "en": "Eid al-Adha",
+        "ar": "عيد الأضحى المبارك"
+      },
+      "description": {
+        "en": "Four days of the greater feast.",
+        "ar": "أربعة أيام من العيد الأكبر."
+      }
+    },
+    {
+      "id": "tashreeq",
+      "layer": "ISLAMIC",
+      "category": "RELIGIOUS_COMMEMORATION",
+      "rule": {
+        "type": "fixed_hijri",
+        "month": 12,
+        "day": 11
+      },
+      "untilRule": null,
+      "durationDays": 3,
+      "importance": "MINOR",
+      "officialHoliday": false,
+      "egyptDayOff": false,
+      "civilDecreeDate": false,
+      "artworkKey": "tashreeq",
+      "seasonKey": null,
+      "paletteKey": "eid_adha_green",
+      "notification": {
+        "dayBeforeTime": "20:00",
+        "dayOfTime": "08:00",
+        "extraLeadDays": [],
+        "notifyOnLaterDays": false,
+        "exemptFromQuietHours": false
+      },
+      "sources": [
+        {
+          "label": "Rule-based: Hijri calendar via Umm al-Qura table with user sighting settings",
+          "url": null,
+          "retrievedOn": null
+        }
+      ],
+      "verification": "PARTIAL",
+      "enabledByDefault": true,
+      "name": {
+        "en": "Days of Tashreeq",
+        "ar": "أيام التشريق"
+      },
+      "description": {
+        "en": "The three days after Eid al-Adha.",
+        "ar": "الأيام الثلاثة التي تلي عيد الأضحى."
+      }
+    },
+    {
+      "id": "white_days",
+      "layer": "ISLAMIC",
+      "category": "RELIGIOUS_FAST",
+      "rule": {
+        "type": "monthly_hijri_days",
+        "days": [
+          13,
+          14,
+          15
+        ]
+      },
+      "untilRule": null,
+      "durationDays": 1,
+      "importance": "MINOR",
+      "officialHoliday": false,
+      "egyptDayOff": false,
+      "civilDecreeDate": false,
+      "artworkKey": "white_days",
+      "seasonKey": null,
+      "paletteKey": "hijri_quiet",
+      "notification": {
+        "dayBeforeTime": "20:00",
+        "dayOfTime": "08:00",
+        "extraLeadDays": [],
+        "notifyOnLaterDays": false,
+        "exemptFromQuietHours": false
+      },
+      "sources": [
+        {
+          "label": "Rule-based: Hijri calendar via Umm al-Qura table with user sighting settings",
+          "url": null,
+          "retrievedOn": null
+        }
+      ],
+      "verification": "PARTIAL",
+      "enabledByDefault": false,
+      "name": {
+        "en": "White Days (13-15)",
+        "ar": "الأيام البيض (13-15)"
+      },
+      "description": {
+        "en": "The middle three days of each Hijri month, traditionally fasted.",
+        "ar": "الأيام الثلاثة الوسطى من كل شهر هجري، ويُسن صيامها."
+      }
+    },
+    {
+      "id": "nayrouz",
+      "layer": "COPTIC_CHRISTIAN",
+      "category": "RELIGIOUS_FEAST",
+      "rule": {
+        "type": "fixed_coptic",
+        "month": 1,
+        "day": 1
+      },
+      "untilRule": null,
+      "durationDays": 1,
+      "importance": "MAJOR",
+      "officialHoliday": false,
+      "egyptDayOff": false,
+      "civilDecreeDate": false,
+      "artworkKey": "nayrouz",
+      "seasonKey": "nayrouz",
+      "paletteKey": "nayrouz_blue",
+      "notification": {
+        "dayBeforeTime": "20:00",
+        "dayOfTime": "08:00",
+        "extraLeadDays": [],
+        "notifyOnLaterDays": false,
+        "exemptFromQuietHours": false
+      },
+      "sources": [
+        {
+          "label": "Rule-based: Coptic calendar (13 months, Julian-anchored leap rule)",
+          "url": null,
+          "retrievedOn": null
+        },
+        {
+          "label": "Coptic calendar 1740 (2023-2024) feast table",
+          "url": "https://truecalendar.com/coptic/1740",
+          "retrievedOn": "2026-11-23"
+        }
+      ],
+      "verification": "PARTIAL",
+      "enabledByDefault": true,
+      "name": {
+        "en": "Nayrouz (Coptic New Year)",
+        "ar": "عيد النيروز (رأس السنة القبطية)"
+      },
+      "description": {
+        "en": "The Coptic new year and the feast of the martyrs.",
+        "ar": "رأس السنة القبطية وعيد الشهداء."
+      }
+    },
+    {
+      "id": "coptic_cross",
+      "layer": "COPTIC_CHRISTIAN",
+      "category": "RELIGIOUS_FEAST",
+      "rule": {
+        "type": "fixed_coptic",
+        "month": 2,
+        "day": 17
+      },
+      "untilRule": null,
+      "durationDays": 1,
+      "importance": "STANDARD",
+      "officialHoliday": false,
+      "egyptDayOff": false,
+      "civilDecreeDate": false,
+      "artworkKey": "coptic_cross",
+      "seasonKey": null,
+      "paletteKey": "coptic_joy",
+      "notification": {
+        "dayBeforeTime": "20:00",
+        "dayOfTime": "08:00",
+        "extraLeadDays": [],
+        "notifyOnLaterDays": false,
+        "exemptFromQuietHours": false
+      },
+      "sources": [
+        {
+          "label": "Rule-based: Coptic calendar (13 months, Julian-anchored leap rule)",
+          "url": null,
+          "retrievedOn": null
+        },
+        {
+          "label": "Coptic calendar 1740 (2023-2024) feast table",
+          "url": "https://truecalendar.com/coptic/1740",
+          "retrievedOn": "2026-11-23"
+        }
+      ],
+      "verification": "PARTIAL",
+      "enabledByDefault": true,
+      "name": {
+        "en": "Feast of the Cross",
+        "ar": "عيد الصليب"
+      },
+      "description": {
+        "en": "The seventeenth of Thout, exaltation of the cross in the Coptic tradition.",
+        "ar": "السابع عشر من توت، عيد الصليب في التقليد القبطي."
+      }
+    },
+    {
+      "id": "coptic_christmas",
+      "layer": "COPTIC_CHRISTIAN",
+      "category": "RELIGIOUS_FEAST",
+      "rule": {
+        "type": "fixed_coptic",
+        "month": 4,
+        "day": 29
+      },
+      "untilRule": null,
+      "durationDays": 1,
+      "importance": "MAJOR",
+      "officialHoliday": true,
+      "egyptDayOff": true,
+      "civilDecreeDate": true,
+      "artworkKey": "coptic_christmas",
+      "seasonKey": "coptic_christmas",
+      "paletteKey": "coptic_joy",
+      "notification": {
+        "dayBeforeTime": "20:00",
+        "dayOfTime": "08:00",
+        "extraLeadDays": [
+          3
+        ],
+        "notifyOnLaterDays": false,
+        "exemptFromQuietHours": true
+      },
+      "sources": [
+        {
+          "label": "Rule-based: Coptic calendar (13 months, Julian-anchored leap rule)",
+          "url": null,
+          "retrievedOn": null
+        },
+        {
+          "label": "Coptic calendar 1740 (2023-2024) feast table",
+          "url": "https://truecalendar.com/coptic/1740",
+          "retrievedOn": "2026-11-23"
+        },
+        {
+          "label": "Calendarific: Coptic Christmas Day in Egypt",
+          "url": "https://calendarific.com/holiday/egypt/coptic-christmas-day",
+          "retrievedOn": "2026-11-23"
+        }
+      ],
+      "verification": "VERIFIED",
+      "enabledByDefault": true,
+      "name": {
+        "en": "Coptic Christmas",
+        "ar": "عيد الميلاد المجيد"
+      },
+      "description": {
+        "en": "The nativity on 29 Koiak, which falls on 7 or 8 January; the civil day off is announced by decree.",
+        "ar": "عيد الميلاد في 29 كيهك، ويوافق 7 أو 8 يناير، ويُعلن يوم الإجازة الرسمي بقرار."
+      }
+    },
+    {
+      "id": "epiphany",
+      "layer": "COPTIC_CHRISTIAN",
+      "category": "RELIGIOUS_FEAST",
+      "rule": {
+        "type": "fixed_coptic",
+        "month": 5,
+        "day": 11
+      },
+      "untilRule": null,
+      "durationDays": 1,
+      "importance": "STANDARD",
+      "officialHoliday": false,
+      "egyptDayOff": false,
+      "civilDecreeDate": false,
+      "artworkKey": "epiphany",
+      "seasonKey": null,
+      "paletteKey": "coptic_joy",
+      "notification": {
+        "dayBeforeTime": "20:00",
+        "dayOfTime": "08:00",
+        "extraLeadDays": [],
+        "notifyOnLaterDays": false,
+        "exemptFromQuietHours": false
+      },
+      "sources": [
+        {
+          "label": "Rule-based: Coptic calendar (13 months, Julian-anchored leap rule)",
+          "url": null,
+          "retrievedOn": null
+        },
+        {
+          "label": "Coptic calendar 1740 (2023-2024) feast table",
+          "url": "https://truecalendar.com/coptic/1740",
+          "retrievedOn": "2026-11-23"
+        }
+      ],
+      "verification": "PARTIAL",
+      "enabledByDefault": true,
+      "name": {
+        "en": "Epiphany (Theophany)",
+        "ar": "عيد الغطاس"
+      },
+      "description": {
+        "en": "The baptism of Christ, on 11 Tobi.",
+        "ar": "عيد الغطاس، في الحادي عشر من طوبة."
+      }
+    },
+    {
+      "id": "annunciation",
+      "layer": "COPTIC_CHRISTIAN",
+      "category": "RELIGIOUS_FEAST",
+      "rule": {
+        "type": "fixed_coptic",
+        "month": 7,
+        "day": 29
+      },
+      "untilRule": null,
+      "durationDays": 1,
+      "importance": "STANDARD",
+      "officialHoliday": false,
+      "egyptDayOff": false,
+      "civilDecreeDate": false,
+      "artworkKey": "annunciation",
+      "seasonKey": null,
+      "paletteKey": "coptic_joy",
+      "notification": {
+        "dayBeforeTime": "20:00",
+        "dayOfTime": "08:00",
+        "extraLeadDays": [],
+        "notifyOnLaterDays": false,
+        "exemptFromQuietHours": false
+      },
+      "sources": [
+        {
+          "label": "Rule-based: Coptic calendar (13 months, Julian-anchored leap rule)",
+          "url": null,
+          "retrievedOn": null
+        }
+      ],
+      "verification": "PARTIAL",
+      "enabledByDefault": true,
+      "name": {
+        "en": "Annunciation",
+        "ar": "عيد البشارة"
+      },
+      "description": {
+        "en": "The annunciation, on 29 Paremhat.",
+        "ar": "عيد البشارة، في التاسع والعشرين من برمهات."
+      }
+    },
+    {
+      "id": "holy_family_entry",
+      "layer": "COPTIC_CHRISTIAN",
+      "category": "RELIGIOUS_COMMEMORATION",
+      "rule": {
+        "type": "fixed_coptic",
+        "month": 9,
+        "day": 24
+      },
+      "untilRule": null,
+      "durationDays": 1,
+      "importance": "STANDARD",
+      "officialHoliday": false,
+      "egyptDayOff": false,
+      "civilDecreeDate": false,
+      "artworkKey": "holy_family_entry",
+      "seasonKey": null,
+      "paletteKey": "coptic_joy",
+      "notification": {
+        "dayBeforeTime": "20:00",
+        "dayOfTime": "08:00",
+        "extraLeadDays": [],
+        "notifyOnLaterDays": false,
+        "exemptFromQuietHours": false
+      },
+      "sources": [
+        {
+          "label": "Rule-based: Coptic calendar (13 months, Julian-anchored leap rule)",
+          "url": null,
+          "retrievedOn": null
+        },
+        {
+          "label": "Coptic calendar 1740 (2023-2024) feast table",
+          "url": "https://truecalendar.com/coptic/1740",
+          "retrievedOn": "2026-11-23"
+        }
+      ],
+      "verification": "PARTIAL",
+      "enabledByDefault": true,
+      "name": {
+        "en": "Entry of the Holy Family into Egypt",
+        "ar": "عيد دخول العائلة المقدسة أرض مصر"
+      },
+      "description": {
+        "en": "Commemorates the Holy Family's journey into Egypt, on 24 Pashons.",
+        "ar": "يحيي ذكرى دخول العائلة المقدسة مصر، في الرابع والعشرين من بشنس."
+      }
+    },
+    {
+      "id": "great_lent",
+      "layer": "COPTIC_CHRISTIAN",
+      "category": "RELIGIOUS_FAST",
+      "rule": {
+        "type": "easter_based",
+        "church": "ORTHODOX",
+        "offsetDays": -55
+      },
+      "untilRule": null,
+      "durationDays": 55,
+      "importance": "MAJOR",
+      "officialHoliday": false,
+      "egyptDayOff": false,
+      "civilDecreeDate": false,
+      "artworkKey": "great_lent",
+      "seasonKey": null,
+      "paletteKey": "coptic_joy",
+      "notification": {
+        "dayBeforeTime": "20:00",
+        "dayOfTime": "08:00",
+        "extraLeadDays": [],
+        "notifyOnLaterDays": false,
+        "exemptFromQuietHours": false
+      },
+      "sources": [
+        {
+          "label": "Rule-based: Orthodox (Julian) and Western Easter computus",
+          "url": null,
+          "retrievedOn": null
+        }
+      ],
+      "verification": "PARTIAL",
+      "enabledByDefault": true,
+      "name": {
+        "en": "Great Lent",
+        "ar": "الصوم الكبير"
+      },
+      "description": {
+        "en": "Fifty-five days of fasting before Easter.",
+        "ar": "خمسة وخمسون يومًا من الصيام قبل عيد القيامة."
+      }
+    },
+    {
+      "id": "nineveh_fast",
+      "layer": "COPTIC_CHRISTIAN",
+      "category": "RELIGIOUS_FAST",
+      "rule": {
+        "type": "easter_based",
+        "church": "ORTHODOX",
+        "offsetDays": -97
+      },
+      "untilRule": null,
+      "durationDays": 3,
+      "importance": "MINOR",
+      "officialHoliday": false,
+      "egyptDayOff": false,
+      "civilDecreeDate": false,
+      "artworkKey": "nineveh_fast",
+      "seasonKey": null,
+      "paletteKey": "coptic_joy",
+      "notification": {
+        "dayBeforeTime": "20:00",
+        "dayOfTime": "08:00",
+        "extraLeadDays": [],
+        "notifyOnLaterDays": false,
+        "exemptFromQuietHours": false
+      },
+      "sources": [
+        {
+          "label": "Rule-based: Orthodox (Julian) and Western Easter computus",
+          "url": null,
+          "retrievedOn": null
+        }
+      ],
+      "verification": "UNVERIFIED",
+      "enabledByDefault": false,
+      "name": {
+        "en": "Fast of Nineveh",
+        "ar": "صوم نينوى"
+      },
+      "description": {
+        "en": "Three days commemorating Jonah's preaching; the offset from Easter is not yet confirmed, so it ships disabled.",
+        "ar": "ثلاثة أيام تذكر تبشير يونان؛ الإزاحة من عيد القيامة غير مؤكدة، لذلك يأتي معطلًا."
+      }
+    },
+    {
+      "id": "palm_sunday",
+      "layer": "COPTIC_CHRISTIAN",
+      "category": "RELIGIOUS_FEAST",
+      "rule": {
+        "type": "easter_based",
+        "church": "ORTHODOX",
+        "offsetDays": -7
+      },
+      "untilRule": null,
+      "durationDays": 1,
+      "importance": "MAJOR",
+      "officialHoliday": false,
+      "egyptDayOff": false,
+      "civilDecreeDate": false,
+      "artworkKey": "palm_sunday",
+      "seasonKey": null,
+      "paletteKey": "coptic_joy",
+      "notification": {
+        "dayBeforeTime": "20:00",
+        "dayOfTime": "08:00",
+        "extraLeadDays": [],
+        "notifyOnLaterDays": false,
+        "exemptFromQuietHours": false
+      },
+      "sources": [
+        {
+          "label": "Rule-based: Orthodox (Julian) and Western Easter computus",
+          "url": null,
+          "retrievedOn": null
+        }
+      ],
+      "verification": "PARTIAL",
+      "enabledByDefault": true,
+      "name": {
+        "en": "Palm Sunday",
+        "ar": "أحد الشعانين"
+      },
+      "description": {
+        "en": "The entry into Jerusalem, one week before Easter.",
+        "ar": "ذكرى دخول المسيح أورشليم، قبل عيد القيامة بأسبوع."
+      }
+    },
+    {
+      "id": "good_friday",
+      "layer": "COPTIC_CHRISTIAN",
+      "category": "RELIGIOUS_COMMEMORATION",
+      "rule": {
+        "type": "easter_based",
+        "church": "ORTHODOX",
+        "offsetDays": -2
+      },
+      "untilRule": null,
+      "durationDays": 1,
+      "importance": "MAJOR",
+      "officialHoliday": false,
+      "egyptDayOff": false,
+      "civilDecreeDate": false,
+      "artworkKey": "good_friday",
+      "seasonKey": null,
+      "paletteKey": "coptic_joy",
+      "notification": {
+        "dayBeforeTime": "20:00",
+        "dayOfTime": "08:00",
+        "extraLeadDays": [],
+        "notifyOnLaterDays": false,
+        "exemptFromQuietHours": false
+      },
+      "sources": [
+        {
+          "label": "Rule-based: Orthodox (Julian) and Western Easter computus",
+          "url": null,
+          "retrievedOn": null
+        }
+      ],
+      "verification": "PARTIAL",
+      "enabledByDefault": true,
+      "name": {
+        "en": "Good Friday",
+        "ar": "الجمعة العظيمة"
+      },
+      "description": {
+        "en": "The Friday before Coptic Easter.",
+        "ar": "الجمعة التي تسبق عيد القيامة القبطي."
+      }
+    },
+    {
+      "id": "coptic_easter",
+      "layer": "COPTIC_CHRISTIAN",
+      "category": "RELIGIOUS_FEAST",
+      "rule": {
+        "type": "easter_based",
+        "church": "ORTHODOX",
+        "offsetDays": 0
+      },
+      "untilRule": null,
+      "durationDays": 1,
+      "importance": "MAJOR",
+      "officialHoliday": true,
+      "egyptDayOff": true,
+      "civilDecreeDate": false,
+      "artworkKey": "coptic_easter",
+      "seasonKey": "sham_el_nessim",
+      "paletteKey": "coptic_joy",
+      "notification": {
+        "dayBeforeTime": "20:00",
+        "dayOfTime": "08:00",
+        "extraLeadDays": [],
+        "notifyOnLaterDays": false,
+        "exemptFromQuietHours": true
+      },
+      "sources": [
+        {
+          "label": "Rule-based: Orthodox (Julian) and Western Easter computus",
+          "url": null,
+          "retrievedOn": null
+        },
+        {
+          "label": "Public holiday tables for Egypt, 2026",
+          "url": "https://publicholidays.info/country/egypt/2026",
+          "retrievedOn": "2026-11-23"
+        }
+      ],
+      "verification": "VERIFIED",
+      "enabledByDefault": true,
+      "name": {
+        "en": "Coptic Easter",
+        "ar": "عيد القيامة المجيد"
+      },
+      "description": {
+        "en": "The resurrection, computed with the Julian computus and shown in the Gregorian calendar; a national holiday.",
+        "ar": "عيد القيامة، ويُحسب بالحساب اليولياني ويُعرض بالتقويم الميلادي، وهو عطلة رسمية."
+      }
+    },
+    {
+      "id": "ascension",
+      "layer": "COPTIC_CHRISTIAN",
+      "category": "RELIGIOUS_FEAST",
+      "rule": {
+        "type": "easter_based",
+        "church": "ORTHODOX",
+        "offsetDays": 39
+      },
+      "untilRule": null,
+      "durationDays": 1,
+      "importance": "STANDARD",
+      "officialHoliday": false,
+      "egyptDayOff": false,
+      "civilDecreeDate": false,
+      "artworkKey": "ascension",
+      "seasonKey": null,
+      "paletteKey": "coptic_joy",
+      "notification": {
+        "dayBeforeTime": "20:00",
+        "dayOfTime": "08:00",
+        "extraLeadDays": [],
+        "notifyOnLaterDays": false,
+        "exemptFromQuietHours": false
+      },
+      "sources": [
+        {
+          "label": "Rule-based: Orthodox (Julian) and Western Easter computus",
+          "url": null,
+          "retrievedOn": null
+        }
+      ],
+      "verification": "PARTIAL",
+      "enabledByDefault": true,
+      "name": {
+        "en": "Ascension",
+        "ar": "عيد الصعود"
+      },
+      "description": {
+        "en": "Forty days after Easter.",
+        "ar": "بعد عيد القيامة بأربعين يومًا."
+      }
+    },
+    {
+      "id": "pentecost",
+      "layer": "COPTIC_CHRISTIAN",
+      "category": "RELIGIOUS_FEAST",
+      "rule": {
+        "type": "easter_based",
+        "church": "ORTHODOX",
+        "offsetDays": 49
+      },
+      "untilRule": null,
+      "durationDays": 1,
+      "importance": "STANDARD",
+      "officialHoliday": false,
+      "egyptDayOff": false,
+      "civilDecreeDate": false,
+      "artworkKey": "pentecost",
+      "seasonKey": null,
+      "paletteKey": "coptic_joy",
+      "notification": {
+        "dayBeforeTime": "20:00",
+        "dayOfTime": "08:00",
+        "extraLeadDays": [],
+        "notifyOnLaterDays": false,
+        "exemptFromQuietHours": false
+      },
+      "sources": [
+        {
+          "label": "Rule-based: Orthodox (Julian) and Western Easter computus",
+          "url": null,
+          "retrievedOn": null
+        }
+      ],
+      "verification": "PARTIAL",
+      "enabledByDefault": true,
+      "name": {
+        "en": "Pentecost",
+        "ar": "عيد العنصرة"
+      },
+      "description": {
+        "en": "Fifty days after Easter.",
+        "ar": "بعد عيد القيامة بخمسين يومًا."
+      }
+    },
+    {
+      "id": "apostles_fast",
+      "layer": "COPTIC_CHRISTIAN",
+      "category": "RELIGIOUS_FAST",
+      "rule": {
+        "type": "easter_based",
+        "church": "ORTHODOX",
+        "offsetDays": 50
+      },
+      "untilRule": {
+        "type": "fixed_coptic",
+        "month": 10,
+        "day": 29
+      },
+      "durationDays": 1,
+      "importance": "MINOR",
+      "officialHoliday": false,
+      "egyptDayOff": false,
+      "civilDecreeDate": false,
+      "artworkKey": "apostles_fast",
+      "seasonKey": null,
+      "paletteKey": "coptic_joy",
+      "notification": {
+        "dayBeforeTime": "20:00",
+        "dayOfTime": "08:00",
+        "extraLeadDays": [],
+        "notifyOnLaterDays": false,
+        "exemptFromQuietHours": false
+      },
+      "sources": [
+        {
+          "label": "Rule-based: Orthodox (Julian) and Western Easter computus",
+          "url": null,
+          "retrievedOn": null
+        },
+        {
+          "label": "Rule-based: Coptic calendar (13 months, Julian-anchored leap rule)",
+          "url": null,
+          "retrievedOn": null
+        }
+      ],
+      "verification": "PARTIAL",
+      "enabledByDefault": true,
+      "name": {
+        "en": "Apostles' Fast",
+        "ar": "صوم الرسل"
+      },
+      "description": {
+        "en": "Begins the day after Pentecost and ends on 29 Paoni.",
+        "ar": "يبدأ بعد عيد العنصرة وينتهي في 29 بؤونة."
+      }
+    },
+    {
+      "id": "dormition_fast",
+      "layer": "COPTIC_CHRISTIAN",
+      "category": "RELIGIOUS_FAST",
+      "rule": {
+        "type": "fixed_coptic",
+        "month": 12,
+        "day": 1
+      },
+      "untilRule": null,
+      "durationDays": 15,
+      "importance": "MINOR",
+      "officialHoliday": false,
+      "egyptDayOff": false,
+      "civilDecreeDate": false,
+      "artworkKey": "dormition_fast",
+      "seasonKey": null,
+      "paletteKey": "coptic_joy",
+      "notification": {
+        "dayBeforeTime": "20:00",
+        "dayOfTime": "08:00",
+        "extraLeadDays": [],
+        "notifyOnLaterDays": false,
+        "exemptFromQuietHours": false
+      },
+      "sources": [
+        {
+          "label": "Rule-based: Coptic calendar (13 months, Julian-anchored leap rule)",
+          "url": null,
+          "retrievedOn": null
+        }
+      ],
+      "verification": "PARTIAL",
+      "enabledByDefault": true,
+      "name": {
+        "en": "Dormition Fast",
+        "ar": "صوم السيدة العذراء"
+      },
+      "description": {
+        "en": "The first fifteen days of Mesori.",
+        "ar": "أول خمسة عشر يومًا من مسرى."
+      }
+    },
+    {
+      "id": "sham_el_nessim",
+      "layer": "COPTIC_CHRISTIAN",
+      "category": "CULTURAL",
+      "rule": {
+        "type": "offset_from",
+        "anchorOccasionId": "coptic_easter",
+        "days": 1
+      },
+      "untilRule": null,
+      "durationDays": 1,
+      "importance": "MAJOR",
+      "officialHoliday": true,
+      "egyptDayOff": true,
+      "civilDecreeDate": false,
+      "artworkKey": "sham_el_nessim",
+      "seasonKey": "sham_el_nessim",
+      "paletteKey": "sham_green",
+      "notification": {
+        "dayBeforeTime": "20:00",
+        "dayOfTime": "08:00",
+        "extraLeadDays": [],
+        "notifyOnLaterDays": false,
+        "exemptFromQuietHours": true
+      },
+      "sources": [
+        {
+          "label": "Rule-based: Orthodox (Julian) and Western Easter computus",
+          "url": null,
+          "retrievedOn": null
+        },
+        {
+          "label": "Public holiday tables for Egypt, 2026",
+          "url": "https://publicholidays.info/country/egypt/2026",
+          "retrievedOn": "2026-11-23"
+        },
+        {
+          "label": "Egypt holiday calendar 2026 (11holidays)",
+          "url": "https://11holidays.com/holidays/eg/2026",
+          "retrievedOn": "2026-11-23"
+        }
+      ],
+      "verification": "VERIFIED",
+      "enabledByDefault": true,
+      "name": {
+        "en": "Sham El-Nessim",
+        "ar": "شم النسيم"
+      },
+      "description": {
+        "en": "The spring festival on the Monday after Coptic Easter; a national holiday.",
+        "ar": "عيد الربيع في الاثنين التالي لعيد القيامة القبطي، وهو عطلة رسمية."
+      }
+    },
+    {
+      "id": "western_easter",
+      "layer": "COPTIC_CHRISTIAN",
+      "category": "RELIGIOUS_FEAST",
+      "rule": {
+        "type": "easter_based",
+        "church": "WESTERN",
+        "offsetDays": 0
+      },
+      "untilRule": null,
+      "durationDays": 1,
+      "importance": "MINOR",
+      "officialHoliday": false,
+      "egyptDayOff": false,
+      "civilDecreeDate": false,
+      "artworkKey": "western_easter",
+      "seasonKey": null,
+      "paletteKey": "coptic_joy",
+      "notification": {
+        "dayBeforeTime": "20:00",
+        "dayOfTime": "08:00",
+        "extraLeadDays": [],
+        "notifyOnLaterDays": false,
+        "exemptFromQuietHours": false
+      },
+      "sources": [
+        {
+          "label": "Rule-based: Orthodox (Julian) and Western Easter computus",
+          "url": null,
+          "retrievedOn": null
+        }
+      ],
+      "verification": "PARTIAL",
+      "enabledByDefault": false,
+      "name": {
+        "en": "Western Easter",
+        "ar": "عيد القيامة الغربي"
+      },
+      "description": {
+        "en": "The Western Easter, offered as an optional layer.",
+        "ar": "عيد القيامة في التقليد الغربي، ويُعرض كطبقة اختيارية."
+      }
+    },
+    {
+      "id": "western_christmas",
+      "layer": "COPTIC_CHRISTIAN",
+      "category": "RELIGIOUS_FEAST",
+      "rule": {
+        "type": "fixed_gregorian",
+        "month": 12,
+        "day": 25
+      },
+      "untilRule": null,
+      "durationDays": 1,
+      "importance": "MINOR",
+      "officialHoliday": false,
+      "egyptDayOff": false,
+      "civilDecreeDate": false,
+      "artworkKey": "western_christmas",
+      "seasonKey": "new_year_holidays",
+      "paletteKey": "new_year_warm",
+      "notification": {
+        "dayBeforeTime": "20:00",
+        "dayOfTime": "08:00",
+        "extraLeadDays": [],
+        "notifyOnLaterDays": false,
+        "exemptFromQuietHours": false
+      },
+      "sources": [
+        {
+          "label": "United Nations observance calendar (annual fixed dates)",
+          "url": null,
+          "retrievedOn": null
+        }
+      ],
+      "verification": "PARTIAL",
+      "enabledByDefault": false,
+      "name": {
+        "en": "Christmas Day (Western)",
+        "ar": "عيد الميلاد الغربي"
+      },
+      "description": {
+        "en": "25 December, offered as an optional layer.",
+        "ar": "الخامس والعشرون من ديسمبر، ويُعرض كطبقة اختيارية."
+      }
+    },
+    {
+      "id": "spring_equinox",
+      "layer": "ASTRONOMY",
+      "category": "ASTRONOMY",
+      "rule": {
+        "type": "solar_term",
+        "marker": "MARCH_EQUINOX"
+      },
+      "untilRule": null,
+      "durationDays": 1,
+      "importance": "OBSERVANCE",
+      "officialHoliday": false,
+      "egyptDayOff": false,
+      "civilDecreeDate": false,
+      "artworkKey": "spring_equinox",
+      "seasonKey": "spring",
+      "paletteKey": "spring_bloom",
+      "notification": {
+        "dayBeforeTime": "20:00",
+        "dayOfTime": "08:00",
+        "extraLeadDays": [],
+        "notifyOnLaterDays": false,
+        "exemptFromQuietHours": false
+      },
+      "sources": [
+        {
+          "label": "Rule-based: Meeus, Astronomical Algorithms, table 27.B (season markers; checked against SolarSeasons tests)",
+          "url": null,
+          "retrievedOn": null
+        }
+      ],
+      "verification": "PARTIAL",
+      "enabledByDefault": true,
+      "name": {
+        "en": "March equinox",
+        "ar": "الاعتدال الربيعي"
+      },
+      "description": {
+        "en": "The astronomical start of spring.",
+        "ar": "البداية الفلكية للربيع."
+      }
+    },
+    {
+      "id": "june_solstice",
+      "layer": "ASTRONOMY",
+      "category": "ASTRONOMY",
+      "rule": {
+        "type": "solar_term",
+        "marker": "JUNE_SOLSTICE"
+      },
+      "untilRule": null,
+      "durationDays": 1,
+      "importance": "OBSERVANCE",
+      "officialHoliday": false,
+      "egyptDayOff": false,
+      "civilDecreeDate": false,
+      "artworkKey": "june_solstice",
+      "seasonKey": "summer",
+      "paletteKey": "summer_coast",
+      "notification": {
+        "dayBeforeTime": "20:00",
+        "dayOfTime": "08:00",
+        "extraLeadDays": [],
+        "notifyOnLaterDays": false,
+        "exemptFromQuietHours": false
+      },
+      "sources": [
+        {
+          "label": "Rule-based: Meeus, Astronomical Algorithms, table 27.B (season markers; checked against SolarSeasons tests)",
+          "url": null,
+          "retrievedOn": null
+        }
+      ],
+      "verification": "PARTIAL",
+      "enabledByDefault": true,
+      "name": {
+        "en": "June solstice",
+        "ar": "الانقلاب الصيفي"
+      },
+      "description": {
+        "en": "The astronomical start of summer.",
+        "ar": "البداية الفلكية للصيف."
+      }
+    },
+    {
+      "id": "september_equinox",
+      "layer": "ASTRONOMY",
+      "category": "ASTRONOMY",
+      "rule": {
+        "type": "solar_term",
+        "marker": "SEPTEMBER_EQUINOX"
+      },
+      "untilRule": null,
+      "durationDays": 1,
+      "importance": "OBSERVANCE",
+      "officialHoliday": false,
+      "egyptDayOff": false,
+      "civilDecreeDate": false,
+      "artworkKey": "september_equinox",
+      "seasonKey": "autumn",
+      "paletteKey": "autumn_amber",
+      "notification": {
+        "dayBeforeTime": "20:00",
+        "dayOfTime": "08:00",
+        "extraLeadDays": [],
+        "notifyOnLaterDays": false,
+        "exemptFromQuietHours": false
+      },
+      "sources": [
+        {
+          "label": "Rule-based: Meeus, Astronomical Algorithms, table 27.B (season markers; checked against SolarSeasons tests)",
+          "url": null,
+          "retrievedOn": null
+        }
+      ],
+      "verification": "PARTIAL",
+      "enabledByDefault": true,
+      "name": {
+        "en": "September equinox",
+        "ar": "الاعتدال الخريفي"
+      },
+      "description": {
+        "en": "The astronomical start of autumn.",
+        "ar": "البداية الفلكية للخريف."
+      }
+    },
+    {
+      "id": "december_solstice",
+      "layer": "ASTRONOMY",
+      "category": "ASTRONOMY",
+      "rule": {
+        "type": "solar_term",
+        "marker": "DECEMBER_SOLSTICE"
+      },
+      "untilRule": null,
+      "durationDays": 1,
+      "importance": "OBSERVANCE",
+      "officialHoliday": false,
+      "egyptDayOff": false,
+      "civilDecreeDate": false,
+      "artworkKey": "december_solstice",
+      "seasonKey": "winter",
+      "paletteKey": "winter_frost",
+      "notification": {
+        "dayBeforeTime": "20:00",
+        "dayOfTime": "08:00",
+        "extraLeadDays": [],
+        "notifyOnLaterDays": false,
+        "exemptFromQuietHours": false
+      },
+      "sources": [
+        {
+          "label": "Rule-based: Meeus, Astronomical Algorithms, table 27.B (season markers; checked against SolarSeasons tests)",
+          "url": null,
+          "retrievedOn": null
+        }
+      ],
+      "verification": "PARTIAL",
+      "enabledByDefault": true,
+      "name": {
+        "en": "December solstice",
+        "ar": "الانقلاب الشتوي"
+      },
+      "description": {
+        "en": "The astronomical start of winter.",
+        "ar": "البداية الفلكية للشتاء."
+      }
+    },
+    {
+      "id": "khamsin_season",
+      "layer": "SEASONAL_CULTURAL",
+      "category": "SEASON",
+      "rule": {
+        "type": "offset_from",
+        "anchorOccasionId": "spring_equinox",
+        "days": 21
+      },
+      "untilRule": null,
+      "durationDays": 50,
+      "importance": "OBSERVANCE",
+      "officialHoliday": false,
+      "egyptDayOff": false,
+      "civilDecreeDate": false,
+      "artworkKey": "khamsin_season",
+      "seasonKey": null,
+      "paletteKey": "sinai_sand",
+      "notification": {
+        "dayBeforeTime": "20:00",
+        "dayOfTime": "08:00",
+        "extraLeadDays": [],
+        "notifyOnLaterDays": false,
+        "exemptFromQuietHours": false
+      },
+      "sources": [
+        {
+          "label": "Governorate national-day observances (widely published locally)",
+          "url": null,
+          "retrievedOn": null
+        }
+      ],
+      "verification": "PARTIAL",
+      "enabledByDefault": false,
+      "name": {
+        "en": "Khamsin season",
+        "ar": "موسم الخماسين"
+      },
+      "description": {
+        "en": "The fifty days of dusty spring winds that follow the spring equinox.",
+        "ar": "خمسون يومًا من رياح الربيع المغبرة تبدأ بعد الاعتدال الربيعي."
+      }
+    },
+    {
+      "id": "school_year_start",
+      "layer": "SEASONAL_CULTURAL",
+      "category": "CULTURAL",
+      "rule": {
+        "type": "fixed_gregorian",
+        "month": 9,
+        "day": 1
+      },
+      "untilRule": null,
+      "durationDays": 1,
+      "importance": "OBSERVANCE",
+      "officialHoliday": false,
+      "egyptDayOff": false,
+      "civilDecreeDate": false,
+      "artworkKey": "school_year_start",
+      "seasonKey": "back_to_school",
+      "paletteKey": "school_ink",
+      "notification": {
+        "dayBeforeTime": "20:00",
+        "dayOfTime": "08:00",
+        "extraLeadDays": [],
+        "notifyOnLaterDays": false,
+        "exemptFromQuietHours": false
+      },
+      "sources": [
+        {
+          "label": "Governorate national-day observances (widely published locally)",
+          "url": null,
+          "retrievedOn": null
+        }
+      ],
+      "verification": "UNVERIFIED",
+      "enabledByDefault": false,
+      "name": {
+        "en": "School year begins",
+        "ar": "بداية العام الدراسي"
+      },
+      "description": {
+        "en": "A configurable marker for the start of the school year.",
+        "ar": "علامة قابلة للضبط لبداية العام الدراسي."
+      }
+    },
+    {
+      "id": "time_change_spring",
+      "layer": "SEASONAL_CULTURAL",
+      "category": "CULTURAL",
+      "rule": {
+        "type": "fixed_gregorian",
+        "month": 4,
+        "day": 26
+      },
+      "untilRule": null,
+      "durationDays": 1,
+      "importance": "OBSERVANCE",
+      "officialHoliday": false,
+      "egyptDayOff": false,
+      "civilDecreeDate": false,
+      "artworkKey": "time_change_spring",
+      "seasonKey": null,
+      "paletteKey": "neutral",
+      "notification": {
+        "dayBeforeTime": "20:00",
+        "dayOfTime": "08:00",
+        "extraLeadDays": [],
+        "notifyOnLaterDays": false,
+        "exemptFromQuietHours": false
+      },
+      "sources": [
+        {
+          "label": "Egyptian cabinet decree practice: civil observance may move to an adjacent working day",
+          "url": null,
+          "retrievedOn": null
+        }
+      ],
+      "verification": "UNVERIFIED",
+      "enabledByDefault": false,
+      "name": {
+        "en": "Daylight saving begins (Egypt)",
+        "ar": "بداية التوقيت الصيفي (مصر)"
+      },
+      "description": {
+        "en": "Egypt's summer time start has been set by decree in recent years; the date here is unverified, so it ships disabled.",
+        "ar": "يُحدد بدء التوقيت الصيفي في مصر بقرار في السنوات الأخيرة؛ التاريخ هنا غير متحقق، لذلك يأتي معطلًا."
+      }
+    },
+    {
+      "id": "new_year",
+      "layer": "INTERNATIONAL_AWARENESS",
+      "category": "AWARENESS",
+      "rule": {
+        "type": "fixed_gregorian",
+        "month": 1,
+        "day": 1
+      },
+      "untilRule": null,
+      "durationDays": 1,
+      "importance": "STANDARD",
+      "officialHoliday": false,
+      "egyptDayOff": false,
+      "civilDecreeDate": false,
+      "artworkKey": "new_year",
+      "seasonKey": "new_year_holidays",
+      "paletteKey": "new_year_warm",
+      "notification": {
+        "dayBeforeTime": "20:00",
+        "dayOfTime": "08:00",
+        "extraLeadDays": [],
+        "notifyOnLaterDays": false,
+        "exemptFromQuietHours": false
+      },
+      "sources": [
+        {
+          "label": "United Nations observance calendar (annual fixed dates)",
+          "url": null,
+          "retrievedOn": null
+        }
+      ],
+      "verification": "PARTIAL",
+      "enabledByDefault": false,
+      "name": {
+        "en": "New Year's Day",
+        "ar": "رأس السنة الميلادية"
+      },
+      "description": {
+        "en": "The first day of the Gregorian year.",
+        "ar": "أول أيام السنة الميلادية."
+      }
+    },
+    {
+      "id": "valentines_day",
+      "layer": "INTERNATIONAL_AWARENESS",
+      "category": "AWARENESS",
+      "rule": {
+        "type": "fixed_gregorian",
+        "month": 2,
+        "day": 14
+      },
+      "untilRule": null,
+      "durationDays": 1,
+      "importance": "MINOR",
+      "officialHoliday": false,
+      "egyptDayOff": false,
+      "civilDecreeDate": false,
+      "artworkKey": "valentines_day",
+      "seasonKey": "valentine",
+      "paletteKey": "valentine_rose",
+      "notification": {
+        "dayBeforeTime": "20:00",
+        "dayOfTime": "08:00",
+        "extraLeadDays": [],
+        "notifyOnLaterDays": false,
+        "exemptFromQuietHours": false
+      },
+      "sources": [
+        {
+          "label": "United Nations observance calendar (annual fixed dates)",
+          "url": null,
+          "retrievedOn": null
+        }
+      ],
+      "verification": "PARTIAL",
+      "enabledByDefault": false,
+      "name": {
+        "en": "Valentine's Day",
+        "ar": "عيد الحب"
+      },
+      "description": {
+        "en": "A widely observed day for affection.",
+        "ar": "يوم شائع للتعبير عن المودة."
+      }
+    },
+    {
+      "id": "womens_day",
+      "layer": "INTERNATIONAL_AWARENESS",
+      "category": "AWARENESS",
+      "rule": {
+        "type": "fixed_gregorian",
+        "month": 3,
+        "day": 8
+      },
+      "untilRule": null,
+      "durationDays": 1,
+      "importance": "MINOR",
+      "officialHoliday": false,
+      "egyptDayOff": false,
+      "civilDecreeDate": false,
+      "artworkKey": "womens_day",
+      "seasonKey": null,
+      "paletteKey": "mothers_rose",
+      "notification": {
+        "dayBeforeTime": "20:00",
+        "dayOfTime": "08:00",
+        "extraLeadDays": [],
+        "notifyOnLaterDays": false,
+        "exemptFromQuietHours": false
+      },
+      "sources": [
+        {
+          "label": "United Nations observance calendar (annual fixed dates)",
+          "url": null,
+          "retrievedOn": null
+        }
+      ],
+      "verification": "PARTIAL",
+      "enabledByDefault": false,
+      "name": {
+        "en": "International Women's Day",
+        "ar": "اليوم العالمي للمرأة"
+      },
+      "description": {
+        "en": "A United Nations observance.",
+        "ar": "مناسبة في تقويم الأمم المتحدة."
+      }
+    },
+    {
+      "id": "water_day",
+      "layer": "INTERNATIONAL_AWARENESS",
+      "category": "AWARENESS",
+      "rule": {
+        "type": "fixed_gregorian",
+        "month": 3,
+        "day": 22
+      },
+      "untilRule": null,
+      "durationDays": 1,
+      "importance": "MINOR",
+      "officialHoliday": false,
+      "egyptDayOff": false,
+      "civilDecreeDate": false,
+      "artworkKey": "water_day",
+      "seasonKey": null,
+      "paletteKey": "nile_blue",
+      "notification": {
+        "dayBeforeTime": "20:00",
+        "dayOfTime": "08:00",
+        "extraLeadDays": [],
+        "notifyOnLaterDays": false,
+        "exemptFromQuietHours": false
+      },
+      "sources": [
+        {
+          "label": "United Nations observance calendar (annual fixed dates)",
+          "url": null,
+          "retrievedOn": null
+        }
+      ],
+      "verification": "PARTIAL",
+      "enabledByDefault": false,
+      "name": {
+        "en": "World Water Day",
+        "ar": "اليوم العالمي للمياه"
+      },
+      "description": {
+        "en": "A United Nations observance on freshwater.",
+        "ar": "مناسبة أممية عن المياه العذبة."
+      }
+    },
+    {
+      "id": "earth_day",
+      "layer": "INTERNATIONAL_AWARENESS",
+      "category": "AWARENESS",
+      "rule": {
+        "type": "fixed_gregorian",
+        "month": 4,
+        "day": 22
+      },
+      "untilRule": null,
+      "durationDays": 1,
+      "importance": "MINOR",
+      "officialHoliday": false,
+      "egyptDayOff": false,
+      "civilDecreeDate": false,
+      "artworkKey": "earth_day",
+      "seasonKey": null,
+      "paletteKey": "spring_bloom",
+      "notification": {
+        "dayBeforeTime": "20:00",
+        "dayOfTime": "08:00",
+        "extraLeadDays": [],
+        "notifyOnLaterDays": false,
+        "exemptFromQuietHours": false
+      },
+      "sources": [
+        {
+          "label": "United Nations observance calendar (annual fixed dates)",
+          "url": null,
+          "retrievedOn": null
+        }
+      ],
+      "verification": "PARTIAL",
+      "enabledByDefault": false,
+      "name": {
+        "en": "Earth Day",
+        "ar": "يوم الأرض"
+      },
+      "description": {
+        "en": "A global environmental observance.",
+        "ar": "مناسبة بيئية عالمية."
+      }
+    },
+    {
+      "id": "book_day",
+      "layer": "INTERNATIONAL_AWARENESS",
+      "category": "AWARENESS",
+      "rule": {
+        "type": "fixed_gregorian",
+        "month": 4,
+        "day": 23
+      },
+      "untilRule": null,
+      "durationDays": 1,
+      "importance": "MINOR",
+      "officialHoliday": false,
+      "egyptDayOff": false,
+      "civilDecreeDate": false,
+      "artworkKey": "book_day",
+      "seasonKey": null,
+      "paletteKey": "school_ink",
+      "notification": {
+        "dayBeforeTime": "20:00",
+        "dayOfTime": "08:00",
+        "extraLeadDays": [],
+        "notifyOnLaterDays": false,
+        "exemptFromQuietHours": false
+      },
+      "sources": [
+        {
+          "label": "United Nations observance calendar (annual fixed dates)",
+          "url": null,
+          "retrievedOn": null
+        }
+      ],
+      "verification": "PARTIAL",
+      "enabledByDefault": false,
+      "name": {
+        "en": "World Book Day",
+        "ar": "اليوم العالمي للكتاب"
+      },
+      "description": {
+        "en": "A United Nations observance on reading.",
+        "ar": "مناسبة أممية عن القراءة."
+      }
+    },
+    {
+      "id": "environment_day",
+      "layer": "INTERNATIONAL_AWARENESS",
+      "category": "AWARENESS",
+      "rule": {
+        "type": "fixed_gregorian",
+        "month": 6,
+        "day": 5
+      },
+      "untilRule": null,
+      "durationDays": 1,
+      "importance": "MINOR",
+      "officialHoliday": false,
+      "egyptDayOff": false,
+      "civilDecreeDate": false,
+      "artworkKey": "environment_day",
+      "seasonKey": null,
+      "paletteKey": "spring_bloom",
+      "notification": {
+        "dayBeforeTime": "20:00",
+        "dayOfTime": "08:00",
+        "extraLeadDays": [],
+        "notifyOnLaterDays": false,
+        "exemptFromQuietHours": false
+      },
+      "sources": [
+        {
+          "label": "United Nations observance calendar (annual fixed dates)",
+          "url": null,
+          "retrievedOn": null
+        }
+      ],
+      "verification": "PARTIAL",
+      "enabledByDefault": false,
+      "name": {
+        "en": "World Environment Day",
+        "ar": "اليوم العالمي للبيئة"
+      },
+      "description": {
+        "en": "A United Nations observance.",
+        "ar": "مناسبة أممية للبيئة."
+      }
+    },
+    {
+      "id": "mental_health_day",
+      "layer": "INTERNATIONAL_AWARENESS",
+      "category": "AWARENESS",
+      "rule": {
+        "type": "fixed_gregorian",
+        "month": 10,
+        "day": 10
+      },
+      "untilRule": null,
+      "durationDays": 1,
+      "importance": "MINOR",
+      "officialHoliday": false,
+      "egyptDayOff": false,
+      "civilDecreeDate": false,
+      "artworkKey": "mental_health_day",
+      "seasonKey": null,
+      "paletteKey": "hijri_quiet",
+      "notification": {
+        "dayBeforeTime": "20:00",
+        "dayOfTime": "08:00",
+        "extraLeadDays": [],
+        "notifyOnLaterDays": false,
+        "exemptFromQuietHours": false
+      },
+      "sources": [
+        {
+          "label": "United Nations observance calendar (annual fixed dates)",
+          "url": null,
+          "retrievedOn": null
+        }
+      ],
+      "verification": "PARTIAL",
+      "enabledByDefault": false,
+      "name": {
+        "en": "World Mental Health Day",
+        "ar": "اليوم العالمي للصحة النفسية"
+      },
+      "description": {
+        "en": "A United Nations observance on mental health.",
+        "ar": "مناسبة أممية عن الصحة النفسية."
+      }
+    },
+    {
+      "id": "teachers_day_intl",
+      "layer": "INTERNATIONAL_AWARENESS",
+      "category": "AWARENESS",
+      "rule": {
+        "type": "fixed_gregorian",
+        "month": 10,
+        "day": 5
+      },
+      "untilRule": null,
+      "durationDays": 1,
+      "importance": "MINOR",
+      "officialHoliday": false,
+      "egyptDayOff": false,
+      "civilDecreeDate": false,
+      "artworkKey": "teachers_day_intl",
+      "seasonKey": null,
+      "paletteKey": "school_ink",
+      "notification": {
+        "dayBeforeTime": "20:00",
+        "dayOfTime": "08:00",
+        "extraLeadDays": [],
+        "notifyOnLaterDays": false,
+        "exemptFromQuietHours": false
+      },
+      "sources": [
+        {
+          "label": "United Nations observance calendar (annual fixed dates)",
+          "url": null,
+          "retrievedOn": null
+        }
+      ],
+      "verification": "PARTIAL",
+      "enabledByDefault": false,
+      "name": {
+        "en": "World Teachers' Day",
+        "ar": "اليوم العالمي للمعلم"
+      },
+      "description": {
+        "en": "A United Nations observance honouring teachers.",
+        "ar": "مناسبة أممية لتكريم المعلمين."
+      }
+    },
+    {
+      "id": "science_day",
+      "layer": "INTERNATIONAL_AWARENESS",
+      "category": "AWARENESS",
+      "rule": {
+        "type": "fixed_gregorian",
+        "month": 11,
+        "day": 10
+      },
+      "untilRule": null,
+      "durationDays": 1,
+      "importance": "MINOR",
+      "officialHoliday": false,
+      "egyptDayOff": false,
+      "civilDecreeDate": false,
+      "artworkKey": "science_day",
+      "seasonKey": null,
+      "paletteKey": "aurora_default",
+      "notification": {
+        "dayBeforeTime": "20:00",
+        "dayOfTime": "08:00",
+        "extraLeadDays": [],
+        "notifyOnLaterDays": false,
+        "exemptFromQuietHours": false
+      },
+      "sources": [
+        {
+          "label": "United Nations observance calendar (annual fixed dates)",
+          "url": null,
+          "retrievedOn": null
+        }
+      ],
+      "verification": "PARTIAL",
+      "enabledByDefault": false,
+      "name": {
+        "en": "World Science Day",
+        "ar": "اليوم العالمي للعلوم"
+      },
+      "description": {
+        "en": "A United Nations observance on science for peace.",
+        "ar": "مناسبة أممية عن العلم من أجل السلام."
+      }
+    },
+    {
+      "id": "childrens_day",
+      "layer": "INTERNATIONAL_AWARENESS",
+      "category": "AWARENESS",
+      "rule": {
+        "type": "fixed_gregorian",
+        "month": 11,
+        "day": 20
+      },
+      "untilRule": null,
+      "durationDays": 1,
+      "importance": "MINOR",
+      "officialHoliday": false,
+      "egyptDayOff": false,
+      "civilDecreeDate": false,
+      "artworkKey": "childrens_day",
+      "seasonKey": null,
+      "paletteKey": "pastel_rose_quartz",
+      "notification": {
+        "dayBeforeTime": "20:00",
+        "dayOfTime": "08:00",
+        "extraLeadDays": [],
+        "notifyOnLaterDays": false,
+        "exemptFromQuietHours": false
+      },
+      "sources": [
+        {
+          "label": "United Nations observance calendar (annual fixed dates)",
+          "url": null,
+          "retrievedOn": null
+        }
+      ],
+      "verification": "PARTIAL",
+      "enabledByDefault": false,
+      "name": {
+        "en": "World Children's Day",
+        "ar": "اليوم العالمي للطفل"
+      },
+      "description": {
+        "en": "A United Nations observance for children.",
+        "ar": "مناسبة أممية للطفل."
+      }
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="alarms_title">Alarms</string>
+    <string name="alarms_add">New alarm</string>
+    <string name="alarms_new">New alarm</string>
+    <string name="alarms_next">Next: %1$s</string>
+    <string name="alarms_none">No alarm scheduled.</string>
+    <string name="alarms_permission_missing">Exact alarms are not allowed on this phone. Open Settings → Alarms to grant it.</string>
+    <string name="alarms_empty_title">No alarms yet</string>
+    <string name="alarms_empty_body">An alarm uses the system clock: it rings in Doze, after a reboot, and after a time-zone change.</string>
+    <string name="alarms_hour">Hour (0–23)</string>
+    <string name="alarms_minute">Minute</string>
+    <string name="alarms_label">Label</string>
+    <string name="alarms_repeat_daily">Repeat every day</string>
+    <string name="alarms_save">Save</string>
+    <string name="alarms_cancel">Cancel</string>
+</resources>

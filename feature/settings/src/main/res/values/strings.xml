@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_title">Settings</string>
+    <string name="settings_language">Language and numerals</string>
+    <string name="settings_numerals_latin">1 2 3</string>
+    <string name="settings_numerals_arabic">١ ٢ ٣</string>
+    <string name="settings_time">Time and week</string>
+    <string name="settings_hour12">12-hour clock</string>
+    <string name="settings_hijri">Hijri month start</string>
+    <string name="settings_hijri_note">Egypt follows a sighting announcement. Shift the month start if your community is a day earlier or later.</string>
+    <string name="settings_prayer">Prayer calculation</string>
+    <string name="settings_seasons">Seasons and decoration</string>
+    <string name="settings_seasonal_icons">Seasonal launcher icon</string>
+    <string name="settings_notifications">Notifications</string>
+    <string name="settings_notifications_all">Enable notifications</string>
+    <string name="settings_notifications_occasions">Occasion reminders</string>
+    <string name="settings_quiet_hours">Quiet hours: %1$s – %2$s</string>
+    <string name="settings_capabilities">Permissions</string>
+    <string name="settings_granted">Granted</string>
+    <string name="settings_fix">Fix</string>
+    <string name="settings_refresh">Refresh</string>
+    <string name="settings_backup">Backup and restore</string>
+    <string name="settings_export">Export</string>
+    <string name="settings_import">Restore</string>
+    <string name="settings_about">About</string>
+    <string name="settings_catalog_version">Occasion catalog: %1$s</string>
+    <string name="settings_privacy">DAYFLOW has no account and no network permission. Everything stays on this device.</string>
+</resources>

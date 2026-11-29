@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_title">DAYFLOW</string>
+    <string name="onboarding_step">Step %1$d of %2$d</string>
+    <string name="onboarding_language_body">Choose the language DAYFLOW speaks and how it writes numbers. You can change both later.</string>
+    <string name="onboarding_prayer_body">Choose how prayer times are calculated. The Egyptian General Authority of Survey is the default for Egypt.</string>
+    <string name="onboarding_prayer_note">Times are computed on the device from your coordinates. No location permission and no network are used.</string>
+    <string name="onboarding_notifications_body">Alarms need notification permission to show their ring screen, and exact-alarm permission to fire on time.</string>
+    <string name="onboarding_notifications_note">Android may throttle alarms that the system does not consider an alarm clock. DAYFLOW requests exactly the permissions an alarm clock needs and explains each one.</string>
+    <string name="onboarding_open_settings">Open notification settings</string>
+    <string name="onboarding_back">Back</string>
+    <string name="onboarding_next">Next</string>
+    <string name="onboarding_begin">Begin</string>
+</resources>

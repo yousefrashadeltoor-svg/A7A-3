@@ -1,0 +1,6 @@
+{
+  "schemaVersion": 1,
+  "libraryVersion": "0.0.0-unpopulated",
+  "note": "No audio is bundled in this build. The brief forbids synthesised audio and forbids bundling audio whose licence is undocumented, so the library ships empty and the acquisition slots are listed in docs/ASSET_ACQUISITION_MANIFEST.md. The category taxonomy and the 124-sound target live in core/domain/.../sounds/SoundCatalog.kt.",
+  "sounds": []
+}
