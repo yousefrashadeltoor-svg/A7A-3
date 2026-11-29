@@ -1,0 +1,30 @@
+# Build output
+build/
+.gradle/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Signing material is never committed
+keystore.properties
+*.jks
+*.keystore
+
+# IDE
+.idea/
+*.iml
+.fleet/
+.vscode/
+
+# OS noise
+.DS_Store
+Thumbs.db
+
+# Tool caches
+.kotlin/
+*.hprof

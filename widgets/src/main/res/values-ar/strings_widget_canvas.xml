@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_cat_clock">الوقت</string>
+    <string name="widget_cat_date">اليوم</string>
+    <string name="widget_cat_season">الموسم</string>
+    <string name="widget_cat_planning">الآن</string>
+    <string name="widget_cat_alarm">المنبّه</string>
+    <string name="widget_cat_tasks">المهام</string>
+    <string name="widget_cat_health">الصحة</string>
+    <string name="widget_cat_focus">التركيز</string>
+    <string name="widget_cat_review">المراجعة</string>
+    <string name="widget_cat_prayer">الصلاة</string>
+    <string name="widget_cat_utility">الحالة</string>
+    <string name="widget_hint_clock">اضغط لفتح DAYFLOW</string>
+    <string name="widget_hint_date">ميلادي · هجري · قبطي</string>
+    <string name="widget_hint_season">اضغط لمعرض المواسم</string>
+    <string name="widget_hint_planning">اضغط للمخطط</string>
+    <string name="widget_hint_alarm">اضغط للمنبهات</string>
+    <string name="widget_hint_tasks">اضغط للمهام</string>
+    <string name="widget_hint_health">اضغط للعادات</string>
+    <string name="widget_hint_focus">اضغط للتركيز</string>
+    <string name="widget_hint_review">اضغط للمراجعة</string>
+    <string name="widget_hint_prayer">محسوبة على هذا الجهاز</string>
+    <string name="widget_hint_utility">اضغط للتفاصيل</string>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Compose owns every colour and shape; the platform theme only needs to be a correct
+         window background so the first frame is not white before Compose draws. -->
+    <style name="Theme.Dayflow" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/splash_background</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="Theme.Dayflow.Splash" parent="Theme.Dayflow">
+        <item name="android:windowBackground">@drawable/splash_background</item>
+    </style>
+
+    <style name="Theme.Dayflow.Ring" parent="Theme.Dayflow">
+        <item name="android:windowShowWallpaper">true</item>
+        <item name="android:windowBackground">@android:color/black</item>
+    </style>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_language">اللغة والأرقام</string>
+    <string name="settings_numerals_latin">1 2 3</string>
+    <string name="settings_numerals_arabic">١ ٢ ٣</string>
+    <string name="settings_time">الوقت والأسبوع</string>
+    <string name="settings_hour12">نظام 12 ساعة</string>
+    <string name="settings_hijri">بداية الشهر الهجري</string>
+    <string name="settings_hijri_note">تتبع مصر إعلان الرؤية. أزح بداية الشهر إذا كان مجتمعك يبدأ يومًا قبل أو بعد.</string>
+    <string name="settings_prayer">حساب مواقيت الصلاة</string>
+    <string name="settings_seasons">المواسم والزينة</string>
+    <string name="settings_seasonal_icons">أيقونة موسمية للتطبيق</string>
+    <string name="settings_notifications">الإشعارات</string>
+    <string name="settings_notifications_all">تفعيل الإشعارات</string>
+    <string name="settings_notifications_occasions">تنبيهات المناسبات</string>
+    <string name="settings_quiet_hours">ساعات الهدوء: %1$s – %2$s</string>
+    <string name="settings_capabilities">الأذونات</string>
+    <string name="settings_granted">ممنوح</string>
+    <string name="settings_fix">إصلاح</string>
+    <string name="settings_refresh">تحديث</string>
+    <string name="settings_backup">النسخ والاستعادة</string>
+    <string name="settings_export">تصدير</string>
+    <string name="settings_import">استعادة</string>
+    <string name="settings_about">حول</string>
+    <string name="settings_catalog_version">كتالوج المناسبات: %1$s</string>
+    <string name="settings_privacy">لا حساب ولا إذن إنترنت في DAYFLOW. كل شيء يبقى على هذا الجهاز.</string>
+</resources>

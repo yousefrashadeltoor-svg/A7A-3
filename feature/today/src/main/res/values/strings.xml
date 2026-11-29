@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="today_quick_add_label">Quick add</string>
+    <string name="today_quick_add_hint">“غدا ٧ م مقابلة” · “study 45m tomorrow”</string>
+    <string name="today_quick_add_save">Add</string>
+    <string name="today_section_tasks">Today’s plan</string>
+    <string name="today_empty_title">Nothing planned yet</string>
+    <string name="today_empty_body">Add one thing for today in the field above, or open the planner to see the week.</string>
+    <string name="today_empty_action">Open planner</string>
+    <string name="today_footer">Everything here stays on this device.</string>
+</resources>

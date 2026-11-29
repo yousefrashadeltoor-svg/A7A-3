@@ -1,0 +1,50 @@
+# detekt — tuned for a product codebase rather than a teaching sample.
+build:
+  maxIssues: 0
+
+complexity:
+  LongMethod:
+    ignoreAnnotated: ['Composable']
+    threshold: 90
+  LongParameterList:
+    functionThreshold: 10
+    constructorThreshold: 12
+    ignoreAnnotated: ['Composable']
+  TooManyFunctions:
+    thresholdInFiles: 30
+    thresholdInClasses: 25
+    thresholdInInterfaces: 25
+    thresholdInObjects: 25
+  CyclomaticComplexMethod:
+    threshold: 20
+
+style:
+  MagicNumber:
+    active: false
+  MaxLineLength:
+    maxLineLength: 120
+    excludeCommentStatements: true
+  ReturnCount:
+    max: 6
+  UnusedPrivateMember:
+    ignoreAnnotated: ['Preview']
+  ForbiddenComment:
+    comments:
+      - reason: 'Production paths must not carry TODO/FIXME markers.'
+        value: 'TODO:'
+      - reason: 'Production paths must not carry TODO/FIXME markers.'
+        value: 'FIXME:'
+  ForbiddenImport:
+    active: true
+    imports:
+      - value: 'android.webkit.*'
+        reason: 'DAYFLOW is a native app; no WebView anywhere.'
+
+naming:
+  FunctionNaming:
+    ignoreAnnotated: ['Composable']
+  MatchingDeclarationName:
+    active: false
+
+formatting:
+  active: false

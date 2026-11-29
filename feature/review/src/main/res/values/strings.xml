@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="review_title">Review</string>
+    <string name="review_loading">Reading the period…</string>
+    <string name="review_error">The review could not be generated: %1$s</string>
+    <string name="review_score">Score</string>
+    <string name="review_consistency">Consistency</string>
+    <string name="review_followthrough">Follow-through</string>
+    <string name="review_focus">Focus</string>
+    <string name="review_balance">Balance</string>
+    <string name="review_wellbeing">Wellbeing</string>
+    <string name="review_days">%1$d of %2$d days had data</string>
+    <string name="review_insufficient">There is not enough data to judge this period yet.</string>
+    <string name="review_strengths">What went well</string>
+    <string name="review_improve">What to improve</string>
+    <string name="review_period_daily">Day</string>
+    <string name="review_period_weekly">Week</string>
+    <string name="review_period_monthly">Month</string>
+    <string name="review_period_yearly">Year</string>
+</resources>

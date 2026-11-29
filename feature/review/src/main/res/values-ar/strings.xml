@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="review_title">المراجعة</string>
+    <string name="review_loading">جارٍ قراءة الفترة…</string>
+    <string name="review_error">تعذّر إنشاء المراجعة: %1$s</string>
+    <string name="review_score">النتيجة</string>
+    <string name="review_consistency">الثبات</string>
+    <string name="review_followthrough">الالتزام</string>
+    <string name="review_focus">التركيز</string>
+    <string name="review_balance">التوازن</string>
+    <string name="review_wellbeing">العافية</string>
+    <string name="review_days">%1$d من %2$d يومًا فيها بيانات</string>
+    <string name="review_insufficient">لا توجد بيانات كافية لتقييم هذه الفترة بعد.</string>
+    <string name="review_strengths">ما سار جيدًا</string>
+    <string name="review_improve">ما يمكن تحسينه</string>
+    <string name="review_period_daily">يوم</string>
+    <string name="review_period_weekly">أسبوع</string>
+    <string name="review_period_monthly">شهر</string>
+    <string name="review_period_yearly">سنة</string>
+</resources>

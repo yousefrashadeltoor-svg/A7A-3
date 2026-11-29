@@ -1,0 +1,19 @@
+Copyright (c) 2026 The DAYFLOW authors. All rights reserved.
+
+No licence is granted for this repository.
+
+This file exists so that the default position is stated rather than implied. Absent an explicit
+licence, copyright law reserves all rights: the code may be read, but it may not be copied,
+modified, distributed, sublicensed or used in a product without written permission from the copyright
+holder.
+
+Choosing a licence is the repository owner's decision, not a technical one. When one is chosen, it
+must be a real licence text (for example Apache-2.0 or MIT), committed as this file, and recorded in
+TRUTH.md; a placeholder must not remain.
+
+## What this notice does not cover
+
+- Third-party libraries are consumed as dependencies under their own licences; see
+  `docs/THIRD_PARTY_LICENSES.md`.
+- No third-party assets are bundled in this build. When assets are added, their licences and
+  attributions are recorded in `docs/ASSET_CREDITS.md` and are not affected by this notice.

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="today_quick_add_label">إضافة سريعة</string>
+    <string name="today_quick_add_hint">«غدا ٧ م مقابلة» · «study 45m tomorrow»</string>
+    <string name="today_quick_add_save">إضافة</string>
+    <string name="today_section_tasks">خطة اليوم</string>
+    <string name="today_empty_title">لا يوجد شيء مخطط بعد</string>
+    <string name="today_empty_body">أضف شيئًا واحدًا لليوم من الحقل أعلاه، أو افتح المخطط لعرض الأسبوع.</string>
+    <string name="today_empty_action">فتح المخطط</string>
+    <string name="today_footer">كل ما هنا يبقى على هذا الجهاز.</string>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="icon_background_default">#0B1220</color>
+    <color name="icon_background_winter">#0E1B2A</color>
+    <color name="icon_background_spring">#13261C</color>
+    <color name="icon_background_summer">#1B2430</color>
+    <color name="icon_background_autumn">#2A1D14</color>
+    <color name="icon_background_ramadan">#101A2C</color>
+    <color name="icon_background_eid_al_fitr">#241A10</color>
+    <color name="icon_background_eid_al_adha">#101F1A</color>
+    <color name="icon_background_coptic_christmas">#1A1410</color>
+    <color name="icon_background_jan25">#141A24</color>
+    <color name="icon_background_october_victory">#1D1A12</color>
+    <color name="icon_background_new_year_holidays">#20120F</color>
+</resources>

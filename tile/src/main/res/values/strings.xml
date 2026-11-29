@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tile_label">Next up</string>
+    <string name="tile_none">Nothing scheduled</string>
+</resources>
